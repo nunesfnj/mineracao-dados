@@ -1,0 +1,93 @@
+{
+  "animes_no_catalogo": 30593,
+  "animes_com_relacoes_coletadas": 30593,
+  "animes_com_erro_definitivo": 163,
+  "erros_por_status": {
+    "404": 163
+  },
+  "relacoes_anime_anime_brutas": 31796,
+  "relacoes_para_manga_descartadas": 0,
+  "relacoes_brutas_por_tipo": {
+    "other": 7593,
+    "sequel": 5263,
+    "prequel": 5238,
+    "parent_story": 2902,
+    "side_story": 2575,
+    "alternative_version": 2353,
+    "character": 2238,
+    "alternative_setting": 1428,
+    "full_story": 744,
+    "spin_off": 732,
+    "summary": 730
+  },
+  "destinos_fora_do_catalogo": 0,
+  "tipos_usados_no_grafo": [
+    "prequel",
+    "sequel"
+  ],
+  "nos": 30593,
+  "arestas": 5341,
+  "componentes": 25352,
+  "componentes_tamanho_1": 22722,
+  "componentes_tamanho_2_ou_mais": 2630,
+  "animes_em_franquias_2_ou_mais": 7871,
+  "maior_componente": {
+    "tamanho": 62,
+    "raiz": "Change Our Mirai!"
+  },
+  "top10_franquias": [
+    {
+      "tamanho": 62,
+      "raiz_titulo": "Change Our Mirai!"
+    },
+    {
+      "tamanho": 32,
+      "raiz_titulo": "Xi Yangyang Yu Hui Tailang"
+    },
+    {
+      "tamanho": 28,
+      "raiz_titulo": "Byeonsinjadongcha Tobot"
+    },
+    {
+      "tamanho": 24,
+      "raiz_titulo": "Kidou Senshi Gundam"
+    },
+    {
+      "tamanho": 20,
+      "raiz_titulo": "Duel Masters"
+    },
+    {
+      "tamanho": 19,
+      "raiz_titulo": "Hong Mao Lan Tu: Chuang Taikong"
+    },
+    {
+      "tamanho": 18,
+      "raiz_titulo": "Xiong Chumo"
+    },
+    {
+      "tamanho": 18,
+      "raiz_titulo": "Zhu Zhu Xia: Da Nao Huang Gong"
+    },
+    {
+      "tamanho": 17,
+      "raiz_titulo": "Yami Shibai"
+    },
+    {
+      "tamanho": 16,
+      "raiz_titulo": "Hello Carbot"
+    }
+  ],
+  "grau_medio": 0.3492,
+  "animes_por_tipo": {
+    "tv": 8737,
+    "movie": 5068,
+    "music": 4559,
+    "ona": 4425,
+    "ova": 4271,
+    "special": 1771,
+    "tv_special": 815,
+    "cm": 519,
+    "pv": 367,
+    "unknown": 61
+  }
+}

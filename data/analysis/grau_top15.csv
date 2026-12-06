@@ -1,0 +1,31 @@
+versao,mal_id,titulo,tipo,grau,franquia_id
+amplo,1960,Sore Ike! Anpanman,tv,106,3
+amplo,21,One Piece,tv,74,5
+amplo,235,Meitantei Conan,tv,67,1
+amplo,2471,Doraemon (1979),tv,49,2
+amplo,80,Kidou Senshi Gundam,tv,48,0
+amplo,1412,Lupin III,tv,44,1
+amplo,966,Crayon Shin-chan,tv,43,2
+amplo,1534,Futari wa Precure: Splash☆Star,tv,33,8
+amplo,813,Dragon Ball Z,tv,31,12
+amplo,3692,Yes! Precure 5 GoGo!,tv,31,8
+amplo,1929,Futari wa Precure: Max Heart,tv,30,8
+amplo,5684,Fresh Precure!,tv,30,8
+amplo,527,Pokemon,tv,29,4
+amplo,7645,Heartcatch Precure!,tv,29,8
+amplo,603,Futari wa Precure,tv,28,8
+estrito,3000,Taiho Shichau zo: Full Throttle,tv,7,72
+estrito,1372,Taiho Shichau zo (TV),tv,6,72
+estrito,1577,Taiho Shichau zo,ova,6,72
+estrito,2011,Taiho Shichau zo Special,tv,6,72
+estrito,2013,Taiho Shichau zo The Movie,movie,6,72
+estrito,2014,Taiho Shichau zo: Second Season,tv,6,72
+estrito,4162,Taiho Shichau zo: Nagisa no Koutsuu Yuudou,tv_special,6,72
+estrito,1495,Maetel Legend,ova,5,26
+estrito,8158,Gegege no Kitarou: Jigoku-hen,tv,5,141
+estrito,11741,Fate/Zero 2nd Season,tv,5,33
+estrito,45455,Maiquan Keke Bao Dao Qiyu Ji,tv,5,41
+estrito,48,.hack//Sign,tv,4,92
+estrito,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,4,3
+estrito,85,Kidou Senshi Zeta Gundam,tv,4,3
+estrito,88,Kidou Senshi Gundam F91,movie,4,3

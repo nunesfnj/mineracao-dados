@@ -1,0 +1,100 @@
+{
+  "animes_no_catalogo": 30593,
+  "animes_com_relacoes_coletadas": 30593,
+  "animes_com_erro_definitivo": 163,
+  "erros_por_status": {
+    "404": 163
+  },
+  "relacoes_anime_anime_brutas": 31796,
+  "relacoes_para_manga_descartadas": 0,
+  "relacoes_brutas_por_tipo": {
+    "other": 7593,
+    "sequel": 5263,
+    "prequel": 5238,
+    "parent_story": 2902,
+    "side_story": 2575,
+    "alternative_version": 2353,
+    "character": 2238,
+    "alternative_setting": 1428,
+    "full_story": 744,
+    "spin_off": 732,
+    "summary": 730
+  },
+  "destinos_fora_do_catalogo": 0,
+  "tipos_usados_no_grafo": [
+    "alternative_setting",
+    "alternative_version",
+    "full_story",
+    "parent_story",
+    "prequel",
+    "sequel",
+    "side_story",
+    "spin_off",
+    "summary"
+  ],
+  "nos": 30593,
+  "arestas": 11395,
+  "componentes": 20786,
+  "componentes_tamanho_1": 17420,
+  "componentes_tamanho_2_ou_mais": 3366,
+  "animes_em_franquias_2_ou_mais": 13173,
+  "maior_componente": {
+    "tamanho": 131,
+    "raiz": "Kidou Senshi Gundam"
+  },
+  "top10_franquias": [
+    {
+      "tamanho": 131,
+      "raiz_titulo": "Kidou Senshi Gundam"
+    },
+    {
+      "tamanho": 131,
+      "raiz_titulo": "Lupin III: Pilot Film"
+    },
+    {
+      "tamanho": 108,
+      "raiz_titulo": "Doraemon"
+    },
+    {
+      "tamanho": 107,
+      "raiz_titulo": "Sore Ike! Anpanman"
+    },
+    {
+      "tamanho": 98,
+      "raiz_titulo": "Pokemon"
+    },
+    {
+      "tamanho": 75,
+      "raiz_titulo": "One Piece: Taose! Kaizoku Ganzack"
+    },
+    {
+      "tamanho": 67,
+      "raiz_titulo": "Hakushon Daimaou"
+    },
+    {
+      "tamanho": 62,
+      "raiz_titulo": "Change Our Mirai!"
+    },
+    {
+      "tamanho": 55,
+      "raiz_titulo": "Futari wa Precure"
+    },
+    {
+      "tamanho": 54,
+      "raiz_titulo": "Xi Yangyang Yu Hui Tailang"
+    }
+  ],
+  "grau_medio": 0.7449,
+  "animes_por_tipo": {
+    "tv": 8737,
+    "movie": 5068,
+    "music": 4559,
+    "ona": 4425,
+    "ova": 4271,
+    "special": 1771,
+    "tv_special": 815,
+    "cm": 519,
+    "pv": 367,
+    "unknown": 61
+  }
+}

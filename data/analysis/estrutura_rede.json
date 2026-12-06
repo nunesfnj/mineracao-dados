@@ -1,0 +1,334 @@
+{
+ "metricas": {
+  "amplo": {
+   "inteira": {
+    "nos": 30593,
+    "arestas": 11395,
+    "grau_medio": 0.7449416533193868,
+    "grau_max": 106,
+    "componentes": 20786,
+    "isolados": 17420,
+    "maior_componente": 131,
+    "fracao_maior": 0.0042820252999052075,
+    "clusterizacao_media": 0.041923836656355025,
+    "transitividade": 0.2662351828957894,
+    "triangulos": 3661,
+    "assortatividade_grau": 0.0682737617552769,
+    "caminho_medio_maior": 3.604345273047563,
+    "diametro_maior": 10,
+    "metodo_distancia": "exato"
+   },
+   "sem_isolados": {
+    "nos": 13173,
+    "arestas": 11395,
+    "grau_medio": 1.7300538981249525,
+    "grau_max": 106,
+    "componentes": 3366,
+    "isolados": 0,
+    "maior_componente": 131,
+    "fracao_maior": 0.009944583618006528,
+    "clusterizacao_media": 0.09736399717815754,
+    "transitividade": 0.2662351828957894,
+    "triangulos": 3661,
+    "assortatividade_grau": 0.06827376175527693,
+    "caminho_medio_maior": 3.604345273047563,
+    "diametro_maior": 10,
+    "metodo_distancia": "exato"
+   }
+  },
+  "amplo_tv": {
+   "inteira": {
+    "nos": 5341,
+    "arestas": 1848,
+    "grau_medio": 0.6920052424639581,
+    "grau_max": 23,
+    "componentes": 3888,
+    "isolados": 3125,
+    "maior_componente": 31,
+    "fracao_maior": 0.005804156524995319,
+    "clusterizacao_media": 0.035235725808652224,
+    "transitividade": 0.8567793015693482,
+    "triangulos": 2020,
+    "assortatividade_grau": 0.9655714367144803,
+    "caminho_medio_maior": 6.406451612903226,
+    "diametro_maior": 18,
+    "metodo_distancia": "exato"
+   },
+   "sem_isolados": {
+    "nos": 2216,
+    "arestas": 1848,
+    "grau_medio": 1.667870036101083,
+    "grau_max": 23,
+    "componentes": 763,
+    "isolados": 0,
+    "maior_componente": 31,
+    "fracao_maior": 0.013989169675090252,
+    "clusterizacao_media": 0.08492509546209907,
+    "transitividade": 0.8567793015693482,
+    "triangulos": 2020,
+    "assortatividade_grau": 0.9655714367144805,
+    "caminho_medio_maior": 6.406451612903226,
+    "diametro_maior": 18,
+    "metodo_distancia": "exato"
+   }
+  },
+  "estrito": {
+   "inteira": {
+    "nos": 30593,
+    "arestas": 5341,
+    "grau_medio": 0.3491648416304383,
+    "grau_max": 7,
+    "componentes": 25352,
+    "isolados": 22722,
+    "maior_componente": 62,
+    "fracao_maior": 0.0020266073938482658,
+    "clusterizacao_media": 0.004766263057375404,
+    "transitividade": 0.09993593850096093,
+    "triangulos": 104,
+    "assortatividade_grau": 0.3564179125648949,
+    "caminho_medio_maior": 21.0,
+    "diametro_maior": 61,
+    "metodo_distancia": "exato"
+   },
+   "sem_isolados": {
+    "nos": 7871,
+    "arestas": 5341,
+    "grau_medio": 1.3571337822385974,
+    "grau_max": 7,
+    "componentes": 2630,
+    "isolados": 0,
+    "maior_componente": 62,
+    "fracao_maior": 0.007877016897471731,
+    "clusterizacao_media": 0.018525509555874186,
+    "transitividade": 0.09993593850096093,
+    "triangulos": 104,
+    "assortatividade_grau": 0.3564179125648959,
+    "caminho_medio_maior": 21.0,
+    "diametro_maior": 61,
+    "metodo_distancia": "exato"
+   }
+  },
+  "estrito_tv": {
+   "inteira": {
+    "nos": 5341,
+    "arestas": 1164,
+    "grau_medio": 0.43587343194158396,
+    "grau_max": 5,
+    "componentes": 4184,
+    "isolados": 3468,
+    "maior_componente": 18,
+    "fracao_maior": 0.0033701554016101853,
+    "clusterizacao_media": 0.0022467702677401234,
+    "transitividade": 0.0255863539445629,
+    "triangulos": 4,
+    "assortatividade_grau": 0.1916895355326882,
+    "caminho_medio_maior": 4.2026143790849675,
+    "diametro_maior": 10,
+    "metodo_distancia": "exato"
+   },
+   "sem_isolados": {
+    "nos": 1873,
+    "arestas": 1164,
+    "grau_medio": 1.2429257875066737,
+    "grau_max": 5,
+    "componentes": 716,
+    "isolados": 0,
+    "maior_componente": 18,
+    "fracao_maior": 0.009610250934329953,
+    "clusterizacao_media": 0.006406833956219968,
+    "transitividade": 0.0255863539445629,
+    "triangulos": 4,
+    "assortatividade_grau": 0.19168953553268822,
+    "caminho_medio_maior": 4.2026143790849675,
+    "diametro_maior": 10,
+    "metodo_distancia": "exato"
+   }
+  }
+ },
+ "lei_de_potencia": {
+  "amplo": {
+   "n_k_positivo": 13173,
+   "alpha": 2.9838134765624993,
+   "xmin": 6.0,
+   "n_cauda": 277,
+   "D_ks": 0.0575391121786204,
+   "R_lognormal": -4.046638999166425,
+   "p_lognormal": 0.31177683085054075,
+   "R_exponential": 56.61845394378969,
+   "p_exponential": 1.553921765929336e-05,
+   "R_truncated_power_law": 2.1620157020230124e-07,
+   "p_truncated_power_law": 0.9994753321535117
+  },
+  "amplo_tv": {
+   "n_k_positivo": 2216,
+   "alpha": 2.499829101562499,
+   "xmin": 1.0,
+   "n_cauda": 2216,
+   "D_ks": 0.06805793893584988,
+   "R_lognormal": -28.937587387419512,
+   "p_lognormal": 0.015453041986540279,
+   "R_exponential": 237.0722150097578,
+   "p_exponential": 6.0706209123802515e-05,
+   "R_truncated_power_law": -9.135746457736374,
+   "p_truncated_power_law": 1.9155235855716768e-05
+  },
+  "estrito": {
+   "n_k_positivo": 7871,
+   "alpha": 2.6633056640624995,
+   "xmin": 1.0,
+   "n_cauda": 7871,
+   "D_ks": 0.10599137840672535,
+   "R_lognormal": -1187.5657556161198,
+   "p_lognormal": 1.2099123226087038e-133,
+   "R_exponential": -810.9269428096057,
+   "p_exponential": 7.188861344522649e-301,
+   "R_truncated_power_law": -810.9269272252191,
+   "p_truncated_power_law": 0.0
+  },
+  "estrito_tv": {
+   "n_k_positivo": 1873,
+   "alpha": 2.990112304687499,
+   "xmin": 1.0,
+   "n_cauda": 1873,
+   "D_ks": 0.06759853563548524,
+   "R_lognormal": -202.40325961104838,
+   "p_lognormal": 1.2723530278217516e-27,
+   "R_exponential": -130.3418198790853,
+   "p_exponential": 2.6627005983974384e-56,
+   "R_truncated_power_law": -130.34181521900396,
+   "p_truncated_power_law": 0.0
+  }
+ },
+ "modularidade": {
+  "amplo": {
+   "Q_componentes": 0.9971498934988576,
+   "n_comp_10mais": 182,
+   "Q_louvain": 0.9847716070378632,
+   "n_comunidades": 184,
+   "nos_nas_grandes": 3726
+  },
+  "amplo_tv": {
+   "Q_componentes": 0.978029366016379,
+   "n_comp_10mais": 15,
+   "Q_louvain": 0.722300392476157,
+   "n_comunidades": 16,
+   "nos_nas_grandes": 217
+  },
+  "estrito": {
+   "Q_componentes": 0.9990696649170637,
+   "n_comp_10mais": 42,
+   "Q_louvain": 0.9704880648372576,
+   "n_comunidades": 44,
+   "nos_nas_grandes": 629
+  },
+  "estrito_tv": {
+   "Q_componentes": 0.997466964254083,
+   "n_comp_10mais": 7,
+   "Q_louvain": 0.8614663890541344,
+   "n_comunidades": 8,
+   "nos_nas_grandes": 87
+  }
+ },
+ "louvain_por_componente": {
+  "amplo": [
+   {
+    "componente": 1,
+    "tamanho": 131,
+    "arestas": 195,
+    "comunidades": 13,
+    "Q": 0.680249835634451
+   },
+   {
+    "componente": 2,
+    "tamanho": 131,
+    "arestas": 149,
+    "comunidades": 10,
+    "Q": 0.5739606324039458
+   },
+   {
+    "componente": 3,
+    "tamanho": 108,
+    "arestas": 129,
+    "comunidades": 4,
+    "Q": 0.5233159064960039
+   },
+   {
+    "componente": 4,
+    "tamanho": 107,
+    "arestas": 108,
+    "comunidades": 3,
+    "Q": 0.03497942386831277
+   },
+   {
+    "componente": 5,
+    "tamanho": 98,
+    "arestas": 127,
+    "comunidades": 7,
+    "Q": 0.6638043276086552
+   }
+  ],
+  "estrito": [
+   {
+    "componente": 1,
+    "tamanho": 62,
+    "arestas": 61,
+    "comunidades": 8,
+    "Q": 0.7571889277076055
+   },
+   {
+    "componente": 2,
+    "tamanho": 32,
+    "arestas": 34,
+    "comunidades": 4,
+    "Q": 0.6414359861591695
+   },
+   {
+    "componente": 3,
+    "tamanho": 28,
+    "arestas": 27,
+    "comunidades": 6,
+    "Q": 0.6440329218106995
+   },
+   {
+    "componente": 4,
+    "tamanho": 24,
+    "arestas": 27,
+    "comunidades": 7,
+    "Q": 0.5685871056241426
+   },
+   {
+    "componente": 5,
+    "tamanho": 20,
+    "arestas": 19,
+    "comunidades": 4,
+    "Q": 0.5858725761772853
+   }
+  ]
+ },
+ "estrutura_local": {
+  "amplo": {
+   "comps_2mais": 3366,
+   "arvores": 2966,
+   "nos_em_triangulo": 1850,
+   "maior_clique": 21
+  },
+  "amplo_tv": {
+   "comps_2mais": 763,
+   "arvores": 713,
+   "nos_em_triangulo": 224,
+   "maior_clique": 21
+  },
+  "estrito": {
+   "comps_2mais": 2630,
+   "arvores": 2559,
+   "nos_em_triangulo": 199,
+   "maior_clique": 7
+  },
+  "estrito_tv": {
+   "comps_2mais": 716,
+   "arvores": 710,
+   "nos_em_triangulo": 12,
+   "maior_clique": 3
+  }
+ }
+}
