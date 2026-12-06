@@ -1,0 +1,304 @@
+% Artigo no formato SBC. Requer sbc-template.sty e sbc.bst (ver artigo/LEIAME.md).
+% Compilar:  latexmk -pdf main.tex   (a partir da pasta artigo/)
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\graphicspath{{../figuras/}}
+
+\sloppy
+
+% Marca visível para o que depende do grupo.
+\newcommand{\todo}[1]{\textbf{[TODO: #1]}}
+
+\title{A maldição da segunda temporada: rede de franquias do MyAnimeList e viés de sobrevivência nas avaliações}
+
+\author{Rafael Chang\inst{1}, Ayko Berger Colaço\inst{1}, Tiago Nunes Matos\inst{1}}
+
+\address{Universidade Federal de Viçosa (UFV) -- Viçosa -- MG -- Brasil\\
+  \email{\todo{e-mail de Rafael}, ayko.colaco@ufv.br, \todo{e-mail de Tiago}}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+  The ``second-season curse'' says that anime sequels are worse than the first season. We build the franchise network of MyAnimeList (30,593 entries, relations collected through the official API v2) and ask whether sequels are rated higher than first seasons and, if so, whether this reflects quality or survivorship bias. The network is a collection of 20,786 franchises (connected components): 17,420 are single entries, and 88\% of the 3,366 with two or more entries are trees; the largest has 131 nodes. For TV series, the mean rating rises from 6.94 (first season) to 7.27 (second), but the paired difference within the same franchise is only +0.03 points (95\% CI [$-$0.00; 0.06]), with median +0.11. The chance that a first season gets a sequel grows with its rating (odds ratio 2.45 per point), and the audience falls to about half between the first and the second season. Results are compatible with survivorship bias, but they are observational associations and do not identify the mechanism.
+\end{abstract}
+
+\begin{resumo}
+  A ``maldição da segunda temporada'' diz que as sequências de anime são piores que a primeira temporada. Construímos a rede de franquias do MyAnimeList (30.593 entradas, relações coletadas pela API oficial v2) e perguntamos se as sequências são mais bem avaliadas que a primeira temporada e, se forem, se isso reflete qualidade ou viés de sobrevivência. A rede é um conjunto de 20.786 franquias (componentes conexos): 17.420 são entradas isoladas e 88\% das 3.366 com duas ou mais entradas são árvores; a maior tem 131 nós. Nas séries de TV, a nota média sobe de 6,94 (primeira temporada) para 7,27 (segunda), mas a diferença pareada dentro da mesma franquia é de apenas +0,03 ponto (IC 95\% [$-$0,00; 0,06]), com mediana +0,11. A chance de a primeira temporada ganhar sequência cresce com a nota (razão de chances 2,45 por ponto) e o público cai para cerca de metade entre a primeira e a segunda temporada. Os resultados são compatíveis com viés de sobrevivência, mas são associações observacionais e não identificam o mecanismo.
+\end{resumo}
+
+\section{Introdução}
+
+Entre os fãs de anime circula a ideia de que a segunda temporada é pior que a primeira, a ``maldição da segunda temporada''. A observação ingênua dos dados sugere o contrário: no MyAnimeList (MAL), as séries que são segunda temporada têm nota média maior que as primeiras. Essa comparação, porém, mistura franquias diferentes. Só ganha continuação o que deu certo, e só continua assistindo, e avaliando, quem gostou da temporada anterior. É o chamado viés de sobrevivência, um caso de seleção da amostra por um critério ligado ao resultado que se mede~\cite{heckman1979}.
+
+Este trabalho pergunta: \emph{sequências de anime são mais bem avaliadas que a primeira temporada da franquia? Se forem, isso reflete qualidade ou viés de sobrevivência? Em que ponto da cadeia o público se perde?} Para isso, modelamos o catálogo do MAL como uma rede: cada entrada é um nó e cada relação de franquia (sequência, prequela, história paralela etc.) é uma aresta; cada franquia é um componente conexo.
+
+As contribuições são: (i) uma coleta própria, pela API oficial do MAL, de 30.593 entradas e 31.796 relações; (ii) a caracterização estrutural da rede de franquias, com comparação com modelos aleatórios; e (iii) uma análise da pergunta de pesquisa com comparação pareada dentro da franquia, análise da chance de ganhar sequência e da evolução do público, e testes de sensibilidade. Cada resultado é apresentado como associação observacional, separando o que os dados mostram do que é hipótese.
+
+\section{Trabalhos relacionados}
+
+\paragraph{Sequências e saciedade.} Em cinema, Sood e Drèze~\cite{sood2006} estudam a avaliação de sequências como extensões de marca de bens experienciais e encontram que sequências com título próprio são mais bem avaliadas que as numeradas, efeito que atribuem à saciedade. Basuroy e Chatterjee~\cite{basuroy2008}, com 167 filmes lançados entre 1991 e 1993, encontram que as sequências arrecadam menos que o filme original e que suas receitas semanais caem mais rápido. Esses trabalhos tratam de filmes; não encontramos, em nossa busca, trabalho que compare notas de sequências e primeiras temporadas de séries de anime.
+
+\paragraph{Autosseleção em avaliações online.} Li e Hitt~\cite{li2008} mostram que compradores iniciais podem ter preferências diferentes das dos seguintes, e que isso enviesa as avaliações. Hu, Zhang e Pavlou~\cite{hu2009} atribuem a distribuição em forma de J das notas a dois vieses de autosseleção (de compra e de sub-relato) e argumentam que a média é um mau indicador de qualidade nesse caso. Moe e Schweidel~\cite{moe2012} mostram que as notas já postadas afetam se, e o que, cada pessoa avalia. Todos apontam que a nota média observada depende de quem decide avaliar, o mecanismo que investigamos ao longo da cadeia de temporadas. Em estatística, esse problema é o do viés de seleção~\cite{heckman1979}; já a regressão à média, que também afeta comparações entre medições sucessivas, remonta a Galton~\cite{galton1886}.
+
+\paragraph{Dados do MyAnimeList e redes.} Sosa, Urrego-Lopez e Prieto~\cite{sosa2024} analisam uma rede bipartida usuário--anime do MAL e relacionam o texto das sinopses à formação de comunidades de usuários; Hernández López~\cite{hernandez2024} publica uma rede de recomendações do MAL. Ambos tratam de usuários e recomendações, não da rede de \emph{relações entre obras}, que é o nosso objeto. Para a análise estrutural, usamos conceitos clássicos: redes aleatórias~\cite{erdos1959}, mundo pequeno~\cite{watts1998}, crescimento com ligação preferencial~\cite{barabasi1999}, assortatividade~\cite{newman2002,newman2003}, ajuste de leis de potência~\cite{clauset2009,alstott2014} e detecção de comunidades por modularidade~\cite{blondel2008}.
+
+\section{Conjunto de Dados}
+
+\subsection{Fonte e API}
+
+Usamos a \textbf{API oficial do MyAnimeList, versão 2}~\cite{malapi}, autenticada por um \emph{Client ID} enviado no cabeçalho \texttt{X-MAL-CLIENT-ID} (dados públicos, sem login de usuário). Fizemos uma chamada por anime, \texttt{GET /anime/\{id\}}, com os campos título, datas, nota média (\texttt{mean}), número de avaliadores (\texttt{num\_scoring\_users}), número de usuários que o têm na lista (\texttt{num\_list\_users}), tipo de mídia, status, episódios, duração, estação de estreia, fonte, classificação etária, estúdios, gêneros e \texttt{related\_anime}. Este último traz as relações com o \emph{tipo} da relação, o que a base preliminar que usamos como semente não tinha.
+
+A primeira escolha era a Jikan, API não oficial que raspa o site do MAL. Ela deixou de responder durante o projeto (tempos de conexão esgotados), e o contrato da API oficial proíbe obter dados do MAL por \emph{scraping}; migramos, portanto, para a API oficial. O coletor próprio (\texttt{coletar\_anime.py}) respeita o limite de uma requisição por segundo, repete falhas com espera exponencial (de 2 a 120 s, até 6 tentativas) e grava cada anime em disco ao coletá-lo, o que permite retomar a coleta. O código está em \texttt{<URL-DO-REPOSITORIO>} \todo{trocar pelo link definitivo; o repositório atual é privado, em github.com/AykOwO/mal-franquias}.
+
+\subsection{Descoberta dos ids}
+
+A API v2 não lista o catálogo. A lista inicial tem 30.561 ids da anime-offline-database~\cite{aod} (versão de 04/07/2026). A cada anime coletado, os ids citados em \texttt{related\_anime} que ainda não eram conhecidos entram na fila. A coleta não é, portanto, um censo garantido: um anime sem nenhuma relação e fora da semente não seria encontrado.
+
+\subsection{Volume coletado}
+
+\begin{table}[ht]
+\centering
+\caption{Volume da coleta (08 e 09/11/2026, cerca de 10 horas).}
+\label{tab:volume}
+\small
+\begin{tabular}{lr}
+\toprule
+Medida & Valor \\
+\midrule
+Ids de partida (semente) & 30.561 \\
+Animes coletados & 30.593 \\
+\quad descobertos pelas relações & 195 \\
+Ids da semente sem dado (erro 404) & 163 \\
+Relações anime$\to$anime brutas & 31.796 \\
+Relações para ids não coletados & 0 \\
+Animes com nota (\texttt{mean}) & 20.468 (66,9\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Tabela~\ref{tab:volume} resume o volume. Por tipo, há 8.737 séries de TV, 5.068 filmes, 4.559 clipes musicais, 4.425 ONA, 4.271 OVA, 1.771 especiais, 815 especiais de TV, 519 comerciais e 367 PVs. As relações brutas são de onze tipos; as mais frequentes são \texttt{other} (7.593), \texttt{sequel} (5.263), \texttt{prequel} (5.238), \texttt{parent\_story} (2.902) e \texttt{side\_story} (2.575). Validamos os dados: o grafo não tem laços nem arestas duplicadas, graus e tamanhos de franquia são consistentes, e 3,9\% das relações brutas não têm relação de volta no sentido contrário (633 relações de franquia existem em uma só direção, o que o grafo não dirigido absorve).
+
+\subsection{Limitação dos dados}
+
+\begin{enumerate}
+  \item \textbf{Representatividade.} O MAL é majoritariamente ocidental e anglófono; os resultados descrevem a recepção \emph{no MAL}, não a da indústria ou do Japão.
+  \item \textbf{Autosseleção das notas.} A nota é a média de quem avaliou, e quem chega à segunda temporada gostou da primeira; esse viés é parte da hipótese estudada e não pode ser lido como qualidade.
+  \item \textbf{Retrato do dia.} \texttt{score}, \texttt{members} e \texttt{scored\_by} são os valores de 08--09/11/2026, não da estreia; obras antigas acumularam mais membros, as recentes não estabilizaram, e \texttt{members} inclui quem só marcou ``planeja assistir''.
+  \item \textbf{Nota só acima de 100 avaliadores.} A menor \texttt{scored\_by} entre as entradas com nota é 101; 33,1\% das entradas não têm nota.
+  \item \textbf{Relações curadas por voluntários.} Podem faltar vínculos ou haver assimetrias e uso divergente de categorias; as fronteiras das franquias dependem disso e dos tipos escolhidos.
+  \item \textbf{Granularidade irregular.} O MAL divide temporadas em partes e cadastra recaps, especiais e clipes como entradas próprias; isso infla cadeias e nós (4.559 clipes, 519 comerciais e 367 PVs).
+  \item \textbf{Cobertura parcial.} Semente de julho/2026 mais expansão por relações; entradas posteriores e sem relação conhecida ficam de fora.
+  \item \textbf{Conteúdo adulto.} A API pode restringir entradas adultas; franquias com entradas omitidas podem parecer mais curtas.
+  \item \textbf{Termos de uso.} Uso não comercial, sem \emph{scraping} e sem dados pessoais de usuários (só metadados e estatísticas agregadas); os dados brutos não são redistribuídos.
+\end{enumerate}
+
+\subsection{Definição da rede}
+
+Cada entrada é um nó. Uma aresta liga duas entradas relacionadas; ela é não dirigida e sem duplicatas (``A$\to$B sequência'' e ``B$\to$A prequela'' viram uma aresta). Uma \emph{franquia} é um componente conexo. Trabalhamos com duas definições. A \textbf{ampla} usa nove tipos de relação (\texttt{sequel}, \texttt{prequel}, \texttt{side\_story}, \texttt{parent\_story}, \texttt{spin\_off}, \texttt{alternative\_version}, \texttt{alternative\_setting}, \texttt{full\_story}, \texttt{summary}); a \textbf{estrita} usa só \texttt{sequel} e \texttt{prequel}. Ficam de fora \texttt{character} (só compartilha personagem) e \texttt{other} (genérico), que ligariam obras sem continuidade. Para as séries de TV, usamos também o subgrafo induzido pelas séries de TV de 15 minutos ou mais.
+
+\section{Resultados}
+
+\subsection{Caracterização estrutural da rede}
+
+\begin{table}[ht]
+\centering
+\caption{Métricas básicas das redes (rede inteira, com isolados; os isolados contam como clusterização zero).}
+\label{tab:rede}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+ & Amplo & Estrito & Amplo, TV & Estrito, TV \\
+\midrule
+Nós & 30.593 & 30.593 & 5.341 & 5.341 \\
+Arestas & 11.395 & 5.341 & 1.848 & 1.164 \\
+Grau médio & 0,745 & 0,349 & 0,692 & 0,436 \\
+Grau máximo & 106 & 7 & 23 & 5 \\
+Componentes & 20.786 & 25.352 & 3.888 & 4.184 \\
+Nós isolados & 17.420 & 22.722 & 3.125 & 3.468 \\
+Maior componente & 131 & 62 & 31 & 18 \\
+Componentes (2+ nós) que são árvores & 88,1\% & 97,3\% & 93,4\% & 99,2\% \\
+Clusterização média & 0,042 & 0,005 & 0,035 & 0,002 \\
+Transitividade & 0,266 & 0,100 & 0,857 & 0,026 \\
+Assortatividade de grau & 0,068 & 0,356 & 0,966 & 0,192 \\
+Caminho médio (maior comp.) & 3,60 & 21,0 & 6,41 & 4,20 \\
+Diâmetro (maior comp.) & 10 & 61 & 18 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Grau e componentes.} A Tabela~\ref{tab:rede} mostra uma rede esparsa: no grafo amplo, 17.420 dos 30.593 nós (56,9\%) não têm nenhuma relação de franquia, e restam 3.366 franquias com dois ou mais nós, de tamanho mediano 2. A maior componente (Kidou Senshi Gundam) tem 131 nós, 0,4\% da rede. O maior grau é 106 (Sore Ike! Anpanman, uma estrela com filmes e especiais); entre os dez maiores graus há séries longas como One Piece (74), Meitantei Conan (67) e Doraemon (49). A Figura~\ref{fig:painel} (a)--(c) mostra as distribuições.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{estrutura_painel.png}
+\caption{Estrutura das redes ampla e estrita. (a) Distribuição do grau (k $\geq$ 1). (b) CCDF do grau com ajuste de lei de potência (tracejado). (c) Tamanho das componentes. (d) Diâmetro e (e) caminho médio por componente. (f) Real e modelos nulos (amplo, sem isolados).}
+\label{fig:painel}
+\end{figure}
+
+\paragraph{Lei de potência.} Ajustamos uma lei de potência discreta ao grau dos nós com $k\geq 1$~\cite{clauset2009,alstott2014}. No grafo amplo, $\hat\alpha = 2{,}98$ com $k_{\min}=6$ (277 nós na cauda). O teste de razão de verossimilhança mostra que a potência vence a exponencial ($R=56{,}6$, $p<0{,}001$), mas \emph{não} se distingue da log-normal ($R=-4{,}05$, $p=0{,}31$) nem da potência truncada ($p=1{,}00$). No grafo estrito, e nos subgrafos de TV, as alternativas são preferidas. Com grau máximo de apenas dezenas, o intervalo de ajuste é curto; portanto, \textbf{não afirmamos que a rede seja livre de escala}.
+
+\paragraph{Componentes e modularidade.} Como não há arestas entre franquias, a partição em componentes tem modularidade $Q=0{,}997$ (amplo) e $0{,}999$ (estrito): a divisão em franquias já é a estrutura de comunidades. Dentro das cinco maiores componentes do grafo amplo, o algoritmo de Louvain~\cite{blondel2008} encontra de 3 a 13 comunidades, com $Q$ entre 0,52 e 0,68, exceto na franquia Anpanman ($Q=0{,}035$), que é praticamente uma estrela.
+
+\paragraph{Clusterização e distâncias.} A clusterização média é baixa (0,042 no amplo, 0,005 no estrito) porque a maior parte das franquias é uma árvore (88,1\% e 97,3\% das componentes com dois ou mais nós). Os triângulos se concentram em poucas franquias (3.661 no amplo, com cliques de até 21 nós; 104 no estrito, com cliques de até 7). Como cada franquia é uma componente, as distâncias são calculadas dentro delas: o diâmetro mediano é 1 e o caminho médio da maior componente é 3,60 no amplo; no estrito, a maior componente é uma cadeia de 62 clipes musicais (``Change Our Mirai!''), com diâmetro 61.
+
+\paragraph{Centralidade.} Na maior franquia, as obras de maior grau, intermediação e PageRank são séries centrais (Kidou Senshi Gundam, Zeta Gundam); entre os dez de maior intermediação, oito são séries de TV e dois são especiais. No grafo estrito, todos os dez são clipes musicais.
+
+\paragraph{Assortatividade.} A Tabela~\ref{tab:assort} mostra que obras ligadas compartilham fonte, estúdio, ano e nota: o coeficiente é 0,94 para a fonte (mangá, original etc.), 0,82 para o estúdio, 0,75 para o ano e 0,66 para a nota no grafo amplo; no estrito, 0,97, 0,85, 0,91 e 0,88. Para a pergunta de pesquisa, isso significa que a nota de uma sequência já é parecida com a da primeira série simplesmente por ser da mesma franquia.
+
+\begin{table}[ht]
+\centering
+\caption{Assortatividade por atributo (coeficiente de Newman~\cite{newman2003}; só nós com dado válido).}
+\label{tab:assort}
+\small
+\begin{tabular}{lrr}
+\toprule
+Atributo & Amplo & Estrito \\
+\midrule
+Grau & 0,068 & 0,356 \\
+Tipo de mídia & 0,293 & 0,644 \\
+Fonte & 0,940 & 0,967 \\
+Estúdio principal & 0,816 & 0,853 \\
+Nota & 0,663 & 0,877 \\
+Ano & 0,745 & 0,909 \\
+Membros & 0,244 & 0,720 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Comparação com redes típicas.} Geramos 10 réplicas de modelos com o mesmo número de nós e arestas: Erdős--Rényi $G(n,m)$~\cite{erdos1959}, configuração (mesma sequência de graus) e Barabási--Albert com $m=1$~\cite{barabasi1999} (esta, só sem isolados). A Tabela~\ref{tab:nulos} compara a rede ampla sem isolados. A rede real se distingue de todos: a maior componente é minúscula (131 nós, contra 6.900 a 13.173), a clusterização é de 700 a 1.000 vezes maior que a dos modelos Erdős--Rényi e de configuração, e o grau máximo (106) só é reproduzido pelo modelo de configuração, que o herda por construção (o de Barabási--Albert gera hubs maiores, de 228 em média). A rede de franquias não é, portanto, o resultado de um processo aleatório global, e sim de muitas franquias isoladas, cada uma com um núcleo (\emph{hub}) e extras ligados a ele.
+
+\begin{table}[ht]
+\centering
+\caption{Rede ampla sem isolados (13.173 nós, 11.395 arestas) contra modelos nulos (média $\pm$ desvio-padrão em 10 réplicas). Distâncias dos nulos estimadas por amostra.}
+\label{tab:nulos}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Métrica & Real & Erdős--Rényi & Configuração & Barabási--Albert \\
+\midrule
+Componentes & 3.366 & 2.900 $\pm$ 39 & 2.256 $\pm$ 20 & 1 \\
+Maior componente (nós) & 131 & 9.288 $\pm$ 50 & 6.902 $\pm$ 77 & 13.173 \\
+Grau máximo & 106 & 8,6 $\pm$ 0,7 & 104,8 $\pm$ 1,6 & 228 $\pm$ 83 \\
+Clusterização média & 0,097 & 0,0001 & 0,0001 & 0,0000 \\
+Assortatividade de grau & 0,068 & $-$0,003 & $-$0,005 & $-$0,055 \\
+Caminho médio (maior comp.) & 3,60 & 15,4 & 9,74 & 9,52 \\
+Diâmetro (maior comp.) & 10 & 35,3 & 30,7 & 24,9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\textwidth]{franquias_maiores.png}
+\caption{As seis maiores franquias (grafo amplo). A cor indica a nota média (cinza = sem nota) e o tamanho, o número de membros.}
+\label{fig:franquias}
+\end{figure}
+
+\subsection{Qualidade ou sobrevivência?}
+
+\subsubsection{Recorte e método}
+
+Analisamos as séries de TV com episódios de 15 minutos ou mais e data de estreia: 5.341 séries (de 8.737 de tipo TV), em 3.742 franquias (definição ampla) ou 4.070 (estrita); 777 e 741 franquias, respectivamente, têm duas ou mais séries de TV. A \emph{posição} na franquia é a ordem de estreia (desempate pelo identificador), calculada antes de filtrar por nota. A nota vale só para séries encerradas e com mais de 100 avaliadores. Os intervalos de confiança de 95\% são por \emph{bootstrap}~\cite{efron1979} (10.000 reamostragens, semente fixa), os testes são o de Wilcoxon~\cite{wilcoxon1945} e a regressão logística (\texttt{statsmodels}~\cite{seabold2010}), e os intervalos de proporção são os de Wilson~\cite{wilson1927}. As redes foram manipuladas com o NetworkX~\cite{hagberg2008}.
+
+\subsubsection{Comparação ingênua e pareada}
+
+\begin{table}[ht]
+\centering
+\caption{Nota média por posição (ingênua) e diferença pareada, sequência menos a 1ª série da mesma franquia. Definição estrita; IC 95\% entre colchetes.}
+\label{tab:dif}
+\small
+\begin{tabular}{lrrlrr}
+\toprule
+Posição & Séries & Nota média & Dif. pareada [IC 95\%] & Mediana & \% maior \\
+\midrule
+1ª & 3.493 & 6,94 & -- & -- & -- \\
+2ª & 651 & 7,27 & +0,031 [$-$0,000; 0,061] & +0,11 & 62,8 \\
+3ª & 212 & 7,39 & $-$0,048 [$-$0,128; 0,025] & +0,07 & 57,3 \\
+4ª & 94 & 7,41 & $-$0,073 [$-$0,188; 0,042] & +0,01 & 50,0 \\
+5ª ou mais & 103 & 7,37 & +0,035 [$-$0,124; 0,187] & +0,06 & 52,9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A nota média sobe da 1ª série (6,94) para a 2ª (7,27) e se mantém em torno de 7,4 depois (Tabela~\ref{tab:dif}); na definição ampla, 6,94 e 7,22. Essa diferença de +0,33 mistura franquias diferentes. Na comparação \emph{pareada}, dentro da mesma franquia, a diferença média da 2ª série é de apenas +0,031 ponto (n = 650; IC 95\% [$-$0,000; 0,061]) no estrito e +0,004 [$-$0,032; 0,039] no amplo, e as das posições seguintes não se distinguem de zero. A média e a mediana divergem: a mediana é +0,11 e 62,8\% das segundas séries têm nota maior que a primeira (teste de Wilcoxon, $p<0{,}001$), mas poucas quedas grandes puxam a média para baixo. Entre as 650 segundas séries do estrito, 13 são pelo menos um ponto piores que a 1ª série e só 2 são pelo menos um ponto melhores; a maior queda é de 3,23 pontos (Yakusoku no Neverland, 8,46$\to$5,23). Entre as franquias famosas (1ª série com 200 mil membros ou mais), há também ganhos grandes: Fate/stay night (7,27) para Fate/Zero (8,26) e Bleach (8,01) para Bleach: Sennen Kessen-hen (8,97). São exemplos, não evidência. A Figura~\ref{fig:chance_dif} (embaixo, à esquerda) resume a comparação pareada.
+
+\subsubsection{Viés de sobrevivência: quem ganha sequência?}
+
+Consideramos as primeiras séries estreadas até 2022 (para dar tempo de terem uma sequência), encerradas e com nota; ``ganhar sequência'' significa que a franquia tem duas ou mais séries de TV. A Figura~\ref{fig:chance_dif} (em cima) mostra que a chance cresce com a nota: no estrito, 10,1\% das séries com nota abaixo de 6,0 (24 de 238) ganharam sequência, contra 40,0\% das de nota 8,0 ou mais (72 de 180). Numa regressão logística com ano, fonte e estúdio como controles (n = 2.929; 595 com sequência), cada ponto a mais na nota multiplica a chance por 2,45 (IC 95\% [2,09; 2,89]); no amplo, 2,55 [2,17; 3,01]. Ao incluir o logaritmo do número de membros (que também cresce \emph{por causa} da sequência, e por isso é só uma checagem), a razão de chances da nota cai para 1,65 [1,36; 2,02], mas continua clara.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\textwidth]{sobrev_chance_sequencia.png}\\[2pt]
+\includegraphics[width=0.52\textwidth]{sobrev_diferenca_pareada.png}\hfill
+\includegraphics[width=0.46\textwidth]{sobrev_regressao_media.png}
+\caption{Em cima: chance de a 1ª série ganhar sequência segundo a nota (IC 95\% de Wilson). Embaixo, à esquerda: diferença pareada sequência menos 1ª série, por posição. Embaixo, à direita: diferença da 2ª série pelo quartil da nota da 1ª (regressão à média).}
+\label{fig:chance_dif}
+\end{figure}
+
+\subsubsection{O público ao longo da cadeia}
+
+\begin{table}[ht]
+\centering
+\caption{Razão entre a série seguinte e a anterior (mediana por transição; séries encerradas). ``Taxa'' = avaliadores $\div$ membros. Definição estrita.}
+\label{tab:publico}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Transição & Franquias & Razão de membros [IC 95\%] & \% com menos membros & Razão da taxa \\
+\midrule
+1ª $\to$ 2ª & 723 & 0,51 [0,50; 0,53] & 94\% & 1,04 \\
+2ª $\to$ 3ª & 243 & 0,75 [0,72; 0,81] & 82\% & 0,93 \\
+3ª $\to$ 4ª & 113 & 0,74 [0,68; 0,79] & 88\% & 0,96 \\
+4ª em diante & 62 & 0,79 [0,76; 0,88] & 85\% & 0,97 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Tabela~\ref{tab:publico} mostra que a maior perda é entre a 1ª e a 2ª temporada: a mediana da razão de membros é 0,51 e 94\% das franquias têm menos membros na 2ª série. Depois a perda é menor (razões entre 0,74 e 0,79). A taxa de avaliação (avaliadores por membro) sobe de 34,9\% na 1ª série para 40,4\% na 2ª e cai a 31,4\% a partir da 5ª. Entre as franquias, quanto mais público a sequência retém, maior tende a ser a diferença de nota (Spearman $\rho=0{,}17$ com a razão de membros e $0{,}30$ com a razão da taxa, n = 650), uma associação de fraca a moderada.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.95\textwidth]{sobrev_audiencia.png}
+\caption{Esquerda: razão mediana de membros entre séries consecutivas. Direita: taxa de avaliação (avaliadores por membro) por posição.}
+\label{fig:audiencia}
+\end{figure}
+
+\subsubsection{Regressão à média, época e sensibilidade}
+
+A diferença depende da nota da 1ª série (Figura~\ref{fig:chance_dif}, embaixo à direita): entre as de pior nota (1º quartil), a 2ª é em média 0,107 ponto melhor; entre as de melhor nota (4º quartil), 0,065 pior. A nota da 2ª cresce menos que um-para-um com a da 1ª (inclinação 0,88; IC [0,84; 0,93]), padrão típico de regressão à média. Também há efeito de \emph{época} (estrito): para primeiras séries até 2005, a diferença da 2ª é $-$0,109 (IC exclui zero, n = 184); de 2006 a 2012, +0,097 (n = 147); de 2013 a 2019, +0,068 (IC inclui zero, n = 177); a partir de 2020, +0,097 (n = 142). A média geral, perto de zero, mistura grupos de sinais opostos. Não temos como separar se isso reflete públicos diferentes ao longo do tempo, notas ainda não estabilizadas nas obras recentes ou outra causa.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{sobrev_sensibilidade.png}
+\caption{Sensibilidade: diferença média pareada da 2ª série (IC 95\%) em cada cenário, nas duas definições de franquia.}
+\label{fig:sens}
+\end{figure}
+
+Na análise de sensibilidade (Figura~\ref{fig:sens}), alteramos um parâmetro por vez: \texttt{scored\_by} mínimo de 500 e de 1.000, exclusão de séries com menos de 8 episódios, exclusão de conteúdo adulto (classificação \texttt{rx} e \texttt{r+}) e só franquias estreadas a partir de 2000. A diferença média da 2ª série varia de +0,03 a +0,07 no estrito e de 0,00 a +0,06 no amplo; no estrito, fica claramente positiva ao restringir às franquias recentes (+0,073 [0,040; 0,103]) e com \texttt{scored\_by} de 500 ou mais (+0,045 [0,012; 0,076]). Já a razão de chances da nota na chance de ganhar sequência fica entre 2,27 e 2,60 em todos os cenários, e a mediana da diferença é sempre positiva. Ou seja, a associação entre nota e sobrevivência é estável; o tamanho da diferença média pareada, não.
+
+\subsection{Discussão}
+
+\paragraph{O que os dados sustentam.} O ganho aparente das sequências na comparação ingênua (+0,33) quase desaparece na comparação pareada (+0,03 na média); portanto, a maior parte dele vem de \emph{quais} franquias chegam a ter sequência. Isso é compatível com viés de sobrevivência e com o padrão que a literatura de avaliações online descreve~\cite{li2008,hu2009,moe2012}. Reforça essa leitura que (i) a chance de ganhar sequência cresce com a nota da 1ª série, mesmo controlando ano, fonte e estúdio, e (ii) o público cai a cerca de metade entre a 1ª e a 2ª temporada, o que é compatível com uma nota da sequência dada por um grupo menor e mais autosselecionado (hipótese que os dados não testam diretamente).
+
+\paragraph{O que os dados não sustentam.} Não há ``maldição'': a sequência típica não é pior (mediana +0,11), mas também não há evidência clara de que seja melhor em média, e o resultado depende da época e do recorte. Não conseguimos separar, nos dados, a qualidade real da sequência do efeito da autosseleção do público, nem identificar o mecanismo (decisão de produção, vendas, fonte, fidelidade do público). O que mostramos são associações observacionais.
+
+\paragraph{Cuidados.} A regressão à média explica parte do padrão (quem começa mal tende a melhorar; quem começa muito bem, a cair), e a assortatividade alta mostra que a nota da sequência já se parece com a da 1ª série por pertencerem à mesma franquia. A nota é o retrato do dia da coleta e a posição por data de estreia pode errar quando o MAL divide temporadas em partes, o que o teste sem séries curtas (menos de 8 episódios) mitiga, mas não elimina. A comparação pareada exige nota na 1ª série e na sequência; as séries com poucos avaliadores ficam de fora. Por fim, o MAL é majoritariamente ocidental, e os resultados não se generalizam à recepção no Japão.
+
+\section{Conclusão e trabalhos futuros}
+
+Coletamos pela API oficial do MAL uma rede de 30.593 animes e 31.796 relações, que se organiza em 20.786 franquias (17.420 delas, entradas isoladas; 88\% das demais, árvores), com a maior de 131 nós; a estrutura se distingue de redes aleatórias pela fragmentação, pela clusterização alta em poucas franquias e pela forte assortatividade por fonte, estúdio, ano e nota. Sobre a pergunta de pesquisa, as sequências de TV têm nota média maior que as primeiras temporadas, mas, dentro da mesma franquia, a diferença é pequena (+0,03 em média, +0,11 na mediana), e a chance de uma série ganhar sequência cresce fortemente com a sua nota, o que é compatível com viés de sobrevivência.
+
+Como trabalhos futuros, propomos: obter séries temporais de notas e de membros (e não só o retrato do dia) para estudar a recepção na estreia; tratar explicitamente partes e recaps na definição de posição; usar modelos de seleção (por exemplo, no espírito de~\cite{heckman1979}) para separar sobrevivência de qualidade; e comparar com outras plataformas, como AniList e Kitsu, para testar a generalização além do público do MAL.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}

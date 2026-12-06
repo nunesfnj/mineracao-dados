@@ -1,0 +1,30 @@
+# ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# dados brutos da API do MAL: não são redistribuídos (termos de uso da API).
+# Para regenerar, rode src/coletar_anime.py com a sua própria MAL_CLIENT_ID.
+data/raw/
+# cópia compactada do bruto, só para guardar localmente
+data/arquivo/
+
+# GEXF da versão estrita: 19 MB e regenerável com construir_grafo.py --tipos sequel,prequel
+data/processed_estrito/grafo_franquias.gexf
+
+# pacote gerado para o Overleaf (regenerável com artigo/empacotar_overleaf.py)
+artigo/overleaf.zip
+
+# temporários do LaTeX (artigo)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# Pacote original do template SBC (só o .sty e o .bst ficam em artigo/)
+artigo/modelosparapublicaodeartigos/

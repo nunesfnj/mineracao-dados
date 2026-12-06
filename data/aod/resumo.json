@@ -1,0 +1,24 @@
+{
+  "versao_base": "2026-07-04",
+  "entradas_totais_na_base": null,
+  "nos": 30561,
+  "arestas": 16290,
+  "pares_dirigidos": 31230,
+  "pares_reciprocos": 29880,
+  "relacoes_para_fora": 1,
+  "grau_medio": 1.066064592127221,
+  "componentes": 17159,
+  "isolados": 13603,
+  "franquias_2_ou_mais": 3556,
+  "nos_em_franquias": 16958,
+  "maior_componente": 1886,
+  "nos_por_tipo": {
+    "TV": 8714,
+    "SPECIAL": 8068,
+    "MOVIE": 5061,
+    "ONA": 4419,
+    "OVA": 4267,
+    "UNKNOWN": 32
+  },
+  "com_score": 23573
+}

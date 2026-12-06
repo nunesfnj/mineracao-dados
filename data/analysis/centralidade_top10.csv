@@ -1,0 +1,801 @@
+componente,franquia_id,tamanho,medida,posicao,mal_id,titulo,tipo,valor,grafo
+1,0,131,grau,1,80,Kidou Senshi Gundam,tv,48.0,amplo
+1,0,131,grau,2,85,Kidou Senshi Zeta Gundam,tv,12.0,amplo
+1,0,131,grau,3,40464,Kidou Senshi Gundam: Hikaru Inochi Chronicle U.C.,special,12.0,amplo
+1,0,131,grau,4,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,9.0,amplo
+1,0,131,grau,5,23259,Gundam: G no Reconguista,tv,9.0,amplo
+1,0,131,grau,6,6336,Kidou Senshi Gundam Unicorn,ova,8.0,amplo
+1,0,131,grau,7,87,Kidou Senshi Gundam: Gyakushuu no Char,movie,7.0,amplo
+1,0,131,grau,8,93,Kidou Senshi Gundam SEED,tv,7.0,amplo
+1,0,131,grau,9,3288,Gundam Evolve,ova,7.0,amplo
+1,0,131,grau,10,86,Kidou Senshi Gundam ZZ,tv,6.0,amplo
+1,0,131,intermediacao,1,80,Kidou Senshi Gundam,tv,0.8826986228506803,amplo
+1,0,131,intermediacao,2,93,Kidou Senshi Gundam SEED,tv,0.14555754323196185,amplo
+1,0,131,intermediacao,3,40464,Kidou Senshi Gundam: Hikaru Inochi Chronicle U.C.,special,0.13032544213224007,amplo
+1,0,131,intermediacao,4,23259,Gundam: G no Reconguista,tv,0.12202246074339074,amplo
+1,0,131,intermediacao,5,2302,Kidou Senshi SD Gundam Mk-I,special,0.0887298747763864,amplo
+1,0,131,intermediacao,6,94,Kidou Senshi Gundam SEED Destiny,tv,0.06791890280262373,amplo
+1,0,131,intermediacao,7,37245,Gundam Build Divers,tv,0.06718346253229973,amplo
+1,0,131,intermediacao,8,19319,Gundam Build Fighters,tv,0.06678592725104353,amplo
+1,0,131,intermediacao,9,49828,Kidou Senshi Gundam: Suisei no Majo,tv,0.0607036374478235,amplo
+1,0,131,intermediacao,10,2581,Kidou Senshi Gundam 00,tv,0.06046511627906977,amplo
+1,0,131,proximidade,1,80,Kidou Senshi Gundam,tv,0.5284552845528455,amplo
+1,0,131,proximidade,2,40464,Kidou Senshi Gundam: Hikaru Inochi Chronicle U.C.,special,0.39156626506024095,amplo
+1,0,131,proximidade,3,3288,Gundam Evolve,ova,0.38011695906432746,amplo
+1,0,131,proximidade,4,85,Kidou Senshi Zeta Gundam,tv,0.37900874635568516,amplo
+1,0,131,proximidade,5,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,0.3746397694524496,amplo
+1,0,131,proximidade,6,24371,Kidou Senshi Gundam Unicorn: Episode EX - Hyakunen no Kodoku,special,0.37037037037037035,amplo
+1,0,131,proximidade,7,93,Kidou Senshi Gundam SEED,tv,0.3693181818181818,amplo
+1,0,131,proximidade,8,82,Kidou Senshi Gundam 0080: Pocket no Naka no Sensou,ova,0.36827195467422097,amplo
+1,0,131,proximidade,9,23259,Gundam: G no Reconguista,tv,0.3672316384180791,amplo
+1,0,131,proximidade,10,81,Kidou Senshi Gundam: Dai 08 MS Shoutai,ova,0.36619718309859156,amplo
+1,0,131,pagerank,1,80,Kidou Senshi Gundam,tv,0.11214619629450334,amplo
+1,0,131,pagerank,2,85,Kidou Senshi Zeta Gundam,tv,0.02283242246175869,amplo
+1,0,131,pagerank,3,40464,Kidou Senshi Gundam: Hikaru Inochi Chronicle U.C.,special,0.022504264697464246,amplo
+1,0,131,pagerank,4,23259,Gundam: G no Reconguista,tv,0.019377161226951083,amplo
+1,0,131,pagerank,5,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,0.018305223708782768,amplo
+1,0,131,pagerank,6,93,Kidou Senshi Gundam SEED,tv,0.017951629445891345,amplo
+1,0,131,pagerank,7,6336,Kidou Senshi Gundam Unicorn,ova,0.015795618966882592,amplo
+1,0,131,pagerank,8,3288,Gundam Evolve,ova,0.014439906828203033,amplo
+1,0,131,pagerank,9,94,Kidou Senshi Gundam SEED Destiny,tv,0.014394671027443467,amplo
+1,0,131,pagerank,10,49828,Kidou Senshi Gundam: Suisei no Majo,tv,0.013043891057572244,amplo
+2,1,131,grau,1,235,Meitantei Conan,tv,67.0,amplo
+2,1,131,grau,2,1412,Lupin III,tv,44.0,amplo
+2,1,131,grau,3,2335,Kenyuu Densetsu Yaiba,tv,4.0,amplo
+2,1,131,grau,4,27947,Lupin III (2015),tv,4.0,amplo
+2,1,131,grau,5,1425,Lupin III: Part II,tv,3.0,amplo
+2,1,131,grau,6,1428,Lupin III: Pilot Film (1978),movie,3.0,amplo
+2,1,131,grau,7,1435,Lupin III: Lupin vs. Fukusei-ningen,movie,3.0,amplo
+2,1,131,grau,8,2514,Meitantei Conan OVA 04: Conan to Kid to Crystal Mother,ova,3.0,amplo
+2,1,131,grau,9,6115,Lupin III vs. Meitantei Conan,tv_special,3.0,amplo
+2,1,131,grau,10,8310,Magic Kaito,tv_special,3.0,amplo
+2,1,131,intermediacao,1,235,Meitantei Conan,tv,0.8065593321407275,amplo
+2,1,131,intermediacao,2,1412,Lupin III,tv,0.6532498509242696,amplo
+2,1,131,intermediacao,3,6115,Lupin III vs. Meitantei Conan,tv_special,0.5007751937984496,amplo
+2,1,131,intermediacao,4,1425,Lupin III: Part II,tv,0.10268336314847942,amplo
+2,1,131,intermediacao,5,1426,Lupin III: Part III,tv,0.0887298747763864,amplo
+2,1,131,intermediacao,6,27947,Lupin III (2015),tv,0.0753726893261777,amplo
+2,1,131,intermediacao,7,1369,Meitantei Conan OVA 01: Conan vs. Kid vs. Yaiba - Houtou Soudatsu Daikessen!!,ova,0.06010733452593918,amplo
+2,1,131,intermediacao,8,2335,Kenyuu Densetsu Yaiba,tv,0.0456768038163387,amplo
+2,1,131,intermediacao,9,35857,Lupin III: Part 5,tv,0.030530709600477043,amplo
+2,1,131,intermediacao,10,13203,Lupin the Third: Mine Fujiko to Iu Onna,tv,0.03005366726296959,amplo
+2,1,131,proximidade,1,235,Meitantei Conan,tv,0.4693140794223827,amplo
+2,1,131,proximidade,2,6115,Lupin III vs. Meitantei Conan,tv_special,0.4421768707482993,amplo
+2,1,131,proximidade,3,1412,Lupin III,tv,0.4126984126984127,amplo
+2,1,131,proximidade,4,1369,Meitantei Conan OVA 01: Conan vs. Kid vs. Yaiba - Houtou Soudatsu Daikessen!!,ova,0.32663316582914576,amplo
+2,1,131,proximidade,5,1367,Meitantei Conan Movie 08: Ginyoku no Magician,movie,0.3217821782178218,amplo
+2,1,131,proximidade,6,1505,Meitantei Conan Movie 09: Suihei Senjou no Strategy,movie,0.3217821782178218,amplo
+2,1,131,proximidade,7,1506,Meitantei Conan Movie 10: Tantei-tachi no Requiem,movie,0.3217821782178218,amplo
+2,1,131,proximidade,8,2514,Meitantei Conan OVA 04: Conan to Kid to Crystal Mother,ova,0.3217821782178218,amplo
+2,1,131,proximidade,9,8310,Magic Kaito,tv_special,0.3217821782178218,amplo
+2,1,131,proximidade,10,25517,Magic Kaito 1412,tv,0.3217821782178218,amplo
+2,1,131,pagerank,1,235,Meitantei Conan,tv,0.19898988240642834,amplo
+2,1,131,pagerank,2,1412,Lupin III,tv,0.14267885579038708,amplo
+2,1,131,pagerank,3,27947,Lupin III (2015),tv,0.014750792983904727,amplo
+2,1,131,pagerank,4,2335,Kenyuu Densetsu Yaiba,tv,0.012943148777924416,amplo
+2,1,131,pagerank,5,6115,Lupin III vs. Meitantei Conan,tv_special,0.009747857078360782,amplo
+2,1,131,pagerank,6,13203,Lupin the Third: Mine Fujiko to Iu Onna,tv,0.009491700199716936,amplo
+2,1,131,pagerank,7,60408,Lupin the IIIrd the Movie: Fujimi no Ketsuzoku,movie,0.009491700199716936,amplo
+2,1,131,pagerank,8,1425,Lupin III: Part II,tv,0.009473543049758138,amplo
+2,1,131,pagerank,9,1428,Lupin III: Pilot Film (1978),movie,0.009290681630834586,amplo
+2,1,131,pagerank,10,1435,Lupin III: Lupin vs. Fukusei-ningen,movie,0.009218448747355982,amplo
+3,2,108,grau,1,2471,Doraemon (1979),tv,49.0,amplo
+3,2,108,grau,2,966,Crayon Shin-chan,tv,43.0,amplo
+3,2,108,grau,3,8687,Doraemon (2005),tv,24.0,amplo
+3,2,108,grau,4,2392,Doraemon Movie 26: Nobita no Kyouryuu 2006,movie,3.0,amplo
+3,2,108,grau,5,2673,Doraemon Movie 27: Nobita no Shin Makai Daibouken - 7-nin no Mahoutsukai,movie,3.0,amplo
+3,2,108,grau,6,6930,Doraemon Movie 29: Shin Nobita no Uchuu Kaitakushi,movie,3.0,amplo
+3,2,108,grau,7,10534,Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi,movie,3.0,amplo
+3,2,108,grau,8,19645,Doraemon Movie 34: Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai,movie,3.0,amplo
+3,2,108,grau,9,21469,Stand By Me Doraemon,movie,3.0,amplo
+3,2,108,grau,10,31201,Doraemon Movie 36: Shin Nobita no Nippon Tanjou,movie,3.0,amplo
+3,2,108,intermediacao,1,966,Crayon Shin-chan,tv,0.6327808146711338,amplo
+3,2,108,intermediacao,2,8687,Doraemon (2005),tv,0.6070064068653382,amplo
+3,2,108,intermediacao,3,2471,Doraemon (1979),tv,0.5507553047669429,amplo
+3,2,108,intermediacao,4,35686,Doraemon (2005) Specials,tv_special,0.4852759654381943,amplo
+3,2,108,intermediacao,5,21469,Stand By Me Doraemon,movie,0.0372068418268383,amplo
+3,2,108,intermediacao,6,501,Doraemon,tv,0.018691588785046728,amplo
+3,2,108,intermediacao,7,2634,Doraemon: Kaette Kita Doraemon,special,0.018691588785046728,amplo
+3,2,108,intermediacao,8,2392,Doraemon Movie 26: Nobita no Kyouryuu 2006,movie,0.004966790101686946,amplo
+3,2,108,intermediacao,9,2673,Doraemon Movie 27: Nobita no Shin Makai Daibouken - 7-nin no Mahoutsukai,movie,0.004966790101686946,amplo
+3,2,108,intermediacao,10,6930,Doraemon Movie 29: Shin Nobita no Uchuu Kaitakushi,movie,0.004966790101686946,amplo
+3,2,108,proximidade,1,8687,Doraemon (2005),tv,0.45726495726495725,amplo
+3,2,108,proximidade,2,2471,Doraemon (1979),tv,0.4246031746031746,amplo
+3,2,108,proximidade,3,35686,Doraemon (2005) Specials,tv_special,0.421259842519685,amplo
+3,2,108,proximidade,4,966,Crayon Shin-chan,tv,0.38768115942028986,amplo
+3,2,108,proximidade,5,2392,Doraemon Movie 26: Nobita no Kyouryuu 2006,movie,0.3566666666666667,amplo
+3,2,108,proximidade,6,2673,Doraemon Movie 27: Nobita no Shin Makai Daibouken - 7-nin no Mahoutsukai,movie,0.3566666666666667,amplo
+3,2,108,proximidade,7,6930,Doraemon Movie 29: Shin Nobita no Uchuu Kaitakushi,movie,0.3566666666666667,amplo
+3,2,108,proximidade,8,10534,Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi,movie,0.3566666666666667,amplo
+3,2,108,proximidade,9,19645,Doraemon Movie 34: Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai,movie,0.3566666666666667,amplo
+3,2,108,proximidade,10,31201,Doraemon Movie 36: Shin Nobita no Nippon Tanjou,movie,0.3566666666666667,amplo
+3,2,108,pagerank,1,966,Crayon Shin-chan,tv,0.1771181545049019,amplo
+3,2,108,pagerank,2,2471,Doraemon (1979),tv,0.1625831058883517,amplo
+3,2,108,pagerank,3,8687,Doraemon (2005),tv,0.07548745685375732,amplo
+3,2,108,pagerank,4,21469,Stand By Me Doraemon,movie,0.012392397367198297,amplo
+3,2,108,pagerank,5,57499,Crayon Shin-chan Movie 32: Ora-tachi no Kyouryuu Nikki,movie,0.011915504403544538,amplo
+3,2,108,pagerank,6,2392,Doraemon Movie 26: Nobita no Kyouryuu 2006,movie,0.009858675096361121,amplo
+3,2,108,pagerank,7,2673,Doraemon Movie 27: Nobita no Shin Makai Daibouken - 7-nin no Mahoutsukai,movie,0.009858675096361121,amplo
+3,2,108,pagerank,8,6930,Doraemon Movie 29: Shin Nobita no Uchuu Kaitakushi,movie,0.009858675096361121,amplo
+3,2,108,pagerank,9,10534,Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi,movie,0.009858675096361121,amplo
+3,2,108,pagerank,10,19645,Doraemon Movie 34: Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai,movie,0.009858675096361121,amplo
+4,3,107,grau,1,1960,Sore Ike! Anpanman,tv,106.0,amplo
+4,3,107,grau,2,27373,Sore Ike! Anpanman: Otanjoubi Series,ova,2.0,amplo
+4,3,107,grau,3,53945,Sore Ike! Anpanman: Hoshizora wo Kaese,movie,2.0,amplo
+4,3,107,grau,4,58991,Sore Ike! Anpanman: Happy Otanjoubi Series,ova,2.0,amplo
+4,3,107,grau,5,65201,Sore Ike! Anpanman: Hoshizora wo Kaese (2024),movie,2.0,amplo
+4,3,107,grau,6,9007,Sore Ike! Anpanman: Black Nose to Mahou no Uta,movie,1.0,amplo
+4,3,107,grau,7,9446,Sore Ike! Anpanman: Niji no Pyramid,movie,1.0,amplo
+4,3,107,grau,8,9451,Sore Ike! Anpanman: Ningyohime no Namida,movie,1.0,amplo
+4,3,107,grau,9,10056,Sore Ike! Anpanman: Kyouryuu Nosshii no Daibouken,movie,1.0,amplo
+4,3,107,grau,10,10057,Sore Ike! Anpanman: Tobe! Tobe! Chibigon,movie,1.0,amplo
+4,3,107,intermediacao,1,1960,Sore Ike! Anpanman,tv,0.9996406109613657,amplo
+4,3,107,intermediacao,2,9007,Sore Ike! Anpanman: Black Nose to Mahou no Uta,movie,0.0,amplo
+4,3,107,intermediacao,3,9446,Sore Ike! Anpanman: Niji no Pyramid,movie,0.0,amplo
+4,3,107,intermediacao,4,9451,Sore Ike! Anpanman: Ningyohime no Namida,movie,0.0,amplo
+4,3,107,intermediacao,5,10056,Sore Ike! Anpanman: Kyouryuu Nosshii no Daibouken,movie,0.0,amplo
+4,3,107,intermediacao,6,10057,Sore Ike! Anpanman: Tobe! Tobe! Chibigon,movie,0.0,amplo
+4,3,107,intermediacao,7,10058,Sore Ike! Anpanman: Yuurei Sen wo Yattsukero!!,movie,0.0,amplo
+4,3,107,intermediacao,8,10059,Sore Ike! Anpanman: Tsumikijou no Himitsu,movie,0.0,amplo
+4,3,107,intermediacao,9,10060,Sore Ike! Anpanman: Soratobu Ehon to Glass no Kutsu,movie,0.0,amplo
+4,3,107,intermediacao,10,10061,Sore Ike! Anpanman: Baikinman no Gyakushuu,movie,0.0,amplo
+4,3,107,proximidade,1,1960,Sore Ike! Anpanman,tv,1.0,amplo
+4,3,107,proximidade,2,27373,Sore Ike! Anpanman: Otanjoubi Series,ova,0.5047619047619047,amplo
+4,3,107,proximidade,3,53945,Sore Ike! Anpanman: Hoshizora wo Kaese,movie,0.5047619047619047,amplo
+4,3,107,proximidade,4,58991,Sore Ike! Anpanman: Happy Otanjoubi Series,ova,0.5047619047619047,amplo
+4,3,107,proximidade,5,65201,Sore Ike! Anpanman: Hoshizora wo Kaese (2024),movie,0.5047619047619047,amplo
+4,3,107,proximidade,6,9007,Sore Ike! Anpanman: Black Nose to Mahou no Uta,movie,0.5023696682464455,amplo
+4,3,107,proximidade,7,9446,Sore Ike! Anpanman: Niji no Pyramid,movie,0.5023696682464455,amplo
+4,3,107,proximidade,8,9451,Sore Ike! Anpanman: Ningyohime no Namida,movie,0.5023696682464455,amplo
+4,3,107,proximidade,9,10056,Sore Ike! Anpanman: Kyouryuu Nosshii no Daibouken,movie,0.5023696682464455,amplo
+4,3,107,proximidade,10,10057,Sore Ike! Anpanman: Tobe! Tobe! Chibigon,movie,0.5023696682464455,amplo
+4,3,107,pagerank,1,1960,Sore Ike! Anpanman,tv,0.45215777804250995,amplo
+4,3,107,pagerank,2,27373,Sore Ike! Anpanman: Otanjoubi Series,ova,0.008744254761972837,amplo
+4,3,107,pagerank,3,53945,Sore Ike! Anpanman: Hoshizora wo Kaese,movie,0.008744254761972837,amplo
+4,3,107,pagerank,4,58991,Sore Ike! Anpanman: Happy Otanjoubi Series,ova,0.008744254761972837,amplo
+4,3,107,pagerank,5,65201,Sore Ike! Anpanman: Hoshizora wo Kaese (2024),movie,0.008744254761972837,amplo
+4,3,107,pagerank,6,9007,Sore Ike! Anpanman: Black Nose to Mahou no Uta,movie,0.005028090224603905,amplo
+4,3,107,pagerank,7,9446,Sore Ike! Anpanman: Niji no Pyramid,movie,0.005028090224603905,amplo
+4,3,107,pagerank,8,9451,Sore Ike! Anpanman: Ningyohime no Namida,movie,0.005028090224603905,amplo
+4,3,107,pagerank,9,10056,Sore Ike! Anpanman: Kyouryuu Nosshii no Daibouken,movie,0.005028090224603905,amplo
+4,3,107,pagerank,10,10057,Sore Ike! Anpanman: Tobe! Tobe! Chibigon,movie,0.005028090224603905,amplo
+5,4,98,grau,1,527,Pokemon,tv,29.0,amplo
+5,4,98,grau,2,1564,Pokemon Advanced Generation,tv,18.0,amplo
+5,4,98,grau,3,1565,Pokemon Diamond & Pearl,tv,16.0,amplo
+5,4,98,grau,4,19291,Pokemon XY,tv,13.0,amplo
+5,4,98,grau,5,14093,Pokemon Best Wishes! Season 2,tv,10.0,amplo
+5,4,98,grau,6,42174,"Pokemon no Heisei-shi: Kayou Kara Mokuyou, Soshite Nichiyou e",special,9.0,amplo
+5,4,98,grau,7,9107,Pokemon Best Wishes!,tv,8.0,amplo
+5,4,98,grau,8,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,8.0,amplo
+5,4,98,grau,9,40351,Pokemon (2019),tv,7.0,amplo
+5,4,98,grau,10,31592,Pokemon XY&Z,tv,6.0,amplo
+5,4,98,intermediacao,1,527,Pokemon,tv,0.49512917280314184,amplo
+5,4,98,intermediacao,2,42174,"Pokemon no Heisei-shi: Kayou Kara Mokuyou, Soshite Nichiyou e",special,0.4584386761577484,amplo
+5,4,98,intermediacao,3,1564,Pokemon Advanced Generation,tv,0.29578679839633437,amplo
+5,4,98,intermediacao,4,1565,Pokemon Diamond & Pearl,tv,0.23830183276059563,amplo
+5,4,98,intermediacao,5,19291,Pokemon XY,tv,0.1828242615774831,amplo
+5,4,98,intermediacao,6,14093,Pokemon Best Wishes! Season 2,tv,0.12099083619702175,amplo
+5,4,98,intermediacao,7,34034,Pokemon Sun & Moon,tv,0.11780753968253967,amplo
+5,4,98,intermediacao,8,40351,Pokemon (2019),tv,0.10432237972508591,amplo
+5,4,98,intermediacao,9,9107,Pokemon Best Wishes!,tv,0.08870990836197018,amplo
+5,4,98,intermediacao,10,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.08291170634920635,amplo
+5,4,98,proximidade,1,42174,"Pokemon no Heisei-shi: Kayou Kara Mokuyou, Soshite Nichiyou e",special,0.49489795918367346,amplo
+5,4,98,proximidade,2,527,Pokemon,tv,0.44907407407407407,amplo
+5,4,98,proximidade,3,1564,Pokemon Advanced Generation,tv,0.4429223744292237,amplo
+5,4,98,proximidade,4,1565,Pokemon Diamond & Pearl,tv,0.3943089430894309,amplo
+5,4,98,proximidade,5,34514,Pokemon Generations,ona,0.3943089430894309,amplo
+5,4,98,proximidade,6,9107,Pokemon Best Wishes!,tv,0.3730769230769231,amplo
+5,4,98,proximidade,7,19291,Pokemon XY,tv,0.3730769230769231,amplo
+5,4,98,proximidade,8,31592,Pokemon XY&Z,tv,0.3660377358490566,amplo
+5,4,98,proximidade,9,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.36329588014981273,amplo
+5,4,98,proximidade,10,14093,Pokemon Best Wishes! Season 2,tv,0.36059479553903345,amplo
+5,4,98,pagerank,1,527,Pokemon,tv,0.11173201522299697,amplo
+5,4,98,pagerank,2,1564,Pokemon Advanced Generation,tv,0.0669558611225766,amplo
+5,4,98,pagerank,3,1565,Pokemon Diamond & Pearl,tv,0.05803892923049384,amplo
+5,4,98,pagerank,4,19291,Pokemon XY,tv,0.0444621979883616,amplo
+5,4,98,pagerank,5,14093,Pokemon Best Wishes! Season 2,tv,0.033702999776349725,amplo
+5,4,98,pagerank,6,40351,Pokemon (2019),tv,0.03003998210530037,amplo
+5,4,98,pagerank,7,42174,"Pokemon no Heisei-shi: Kayou Kara Mokuyou, Soshite Nichiyou e",special,0.028416538597858983,amplo
+5,4,98,pagerank,8,9107,Pokemon Best Wishes!,tv,0.02689973516890858,amplo
+5,4,98,pagerank,9,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.026487432512254223,amplo
+5,4,98,pagerank,10,31592,Pokemon XY&Z,tv,0.020853565444242543,amplo
+1,9,31,grau,1,31150,Xi Yangyang Yu Hui Tailang,tv,6.0,amplo_tv
+1,9,31,grau,2,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,4.0,amplo_tv
+1,9,31,grau,3,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,4.0,amplo_tv
+1,9,31,grau,4,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,4.0,amplo_tv
+1,9,31,grau,5,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,4.0,amplo_tv
+1,9,31,grau,6,43997,Xi Yangyang Yu Hui Tailang: Faming Da Zuozhan,tv,3.0,amplo_tv
+1,9,31,grau,7,43998,Xi Yangyang Yu Hui Tailang: Qihuan Tiankong Dao,tv,3.0,amplo_tv
+1,9,31,grau,8,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,3.0,amplo_tv
+1,9,31,grau,9,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,3.0,amplo_tv
+1,9,31,grau,10,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,3.0,amplo_tv
+1,9,31,intermediacao,1,31150,Xi Yangyang Yu Hui Tailang,tv,0.5669731800766282,amplo_tv
+1,9,31,intermediacao,2,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.4804597701149425,amplo_tv
+1,9,31,intermediacao,3,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.45977011494252873,amplo_tv
+1,9,31,intermediacao,4,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,0.43448275862068964,amplo_tv
+1,9,31,intermediacao,5,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,0.4045977011494253,amplo_tv
+1,9,31,intermediacao,6,43986,Xi Yangyang Yu Hui Tailang: Jingji Da Lianmeng,tv,0.3701149425287356,amplo_tv
+1,9,31,intermediacao,7,43987,Xi Yangyang Yu Hui Tailang: Kaixin Riji,tv,0.3310344827586207,amplo_tv
+1,9,31,intermediacao,8,43988,Xi Yangyang Yu Hui Tailang: Kaixin Fangshenshi,tv,0.28735632183908044,amplo_tv
+1,9,31,intermediacao,9,49078,Xi Yangyang Yu Hui Tailang: Kuang Chu Shengli,tv,0.2784291187739462,amplo_tv
+1,9,31,intermediacao,10,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.26003831417624507,amplo_tv
+1,9,31,proximidade,1,31150,Xi Yangyang Yu Hui Tailang,tv,0.22727272727272727,amplo_tv
+1,9,31,proximidade,2,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.2158273381294964,amplo_tv
+1,9,31,proximidade,3,49078,Xi Yangyang Yu Hui Tailang: Kuang Chu Shengli,tv,0.2127659574468085,amplo_tv
+1,9,31,proximidade,4,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,0.2112676056338028,amplo_tv
+1,9,31,proximidade,5,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.20270270270270271,amplo_tv
+1,9,31,proximidade,6,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.20270270270270271,amplo_tv
+1,9,31,proximidade,7,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.20134228187919462,amplo_tv
+1,9,31,proximidade,8,43997,Xi Yangyang Yu Hui Tailang: Faming Da Zuozhan,tv,0.2,amplo_tv
+1,9,31,proximidade,9,43998,Xi Yangyang Yu Hui Tailang: Qihuan Tiankong Dao,tv,0.1986754966887417,amplo_tv
+1,9,31,proximidade,10,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.19230769230769232,amplo_tv
+1,9,31,pagerank,1,31150,Xi Yangyang Yu Hui Tailang,tv,0.0630644375981454,amplo_tv
+1,9,31,pagerank,2,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,0.04780011370662441,amplo_tv
+1,9,31,pagerank,3,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,0.04489578143786696,amplo_tv
+1,9,31,pagerank,4,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.04456522087637817,amplo_tv
+1,9,31,pagerank,5,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,0.04347764784112512,amplo_tv
+1,9,31,pagerank,6,43992,Xi Yangyang Yu Hui Tailang: Mama Le Fengkuang,tv,0.037347015519104354,amplo_tv
+1,9,31,pagerank,7,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,0.0350719026456991,amplo_tv
+1,9,31,pagerank,8,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,0.03378234203538024,amplo_tv
+1,9,31,pagerank,9,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.03350622144987399,amplo_tv
+1,9,31,pagerank,10,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.033344767919701326,amplo_tv
+2,8,25,grau,1,1534,Futari wa Precure: Splash☆Star,tv,23.0,amplo_tv
+2,8,25,grau,2,3692,Yes! Precure 5 GoGo!,tv,23.0,amplo_tv
+2,8,25,grau,3,603,Futari wa Precure,tv,22.0,amplo_tv
+2,8,25,grau,4,1929,Futari wa Precure: Max Heart,tv,22.0,amplo_tv
+2,8,25,grau,5,5684,Fresh Precure!,tv,22.0,amplo_tv
+2,8,25,grau,6,7645,Heartcatch Precure!,tv,22.0,amplo_tv
+2,8,25,grau,7,9893,Suite Precure♪,tv,22.0,amplo_tv
+2,8,25,grau,8,12191,Smile Precure!,tv,22.0,amplo_tv
+2,8,25,grau,9,16419,Dokidoki! Precure,tv,22.0,amplo_tv
+2,8,25,grau,10,21407,Happiness Charge Precure!,tv,22.0,amplo_tv
+2,8,25,intermediacao,1,31884,Mahoutsukai Precure!,tv,0.08350586611456176,amplo_tv
+2,8,25,intermediacao,2,1534,Futari wa Precure: Splash☆Star,tv,0.040372670807453416,amplo_tv
+2,8,25,intermediacao,3,3692,Yes! Precure 5 GoGo!,tv,0.040372670807453416,amplo_tv
+2,8,25,intermediacao,4,603,Futari wa Precure,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,5,1929,Futari wa Precure: Max Heart,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,6,5684,Fresh Precure!,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,7,7645,Heartcatch Precure!,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,8,9893,Suite Precure♪,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,9,12191,Smile Precure!,tv,0.0005175983436853001,amplo_tv
+2,8,25,intermediacao,10,16419,Dokidoki! Precure,tv,0.0005175983436853001,amplo_tv
+2,8,25,proximidade,1,1534,Futari wa Precure: Splash☆Star,tv,0.96,amplo_tv
+2,8,25,proximidade,2,3692,Yes! Precure 5 GoGo!,tv,0.96,amplo_tv
+2,8,25,proximidade,3,603,Futari wa Precure,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,4,1929,Futari wa Precure: Max Heart,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,5,5684,Fresh Precure!,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,6,7645,Heartcatch Precure!,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,7,9893,Suite Precure♪,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,8,12191,Smile Precure!,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,9,16419,Dokidoki! Precure,tv,0.9230769230769231,amplo_tv
+2,8,25,proximidade,10,21407,Happiness Charge Precure!,tv,0.9230769230769231,amplo_tv
+2,8,25,pagerank,1,31884,Mahoutsukai Precure!,tv,0.04722401415176253,amplo_tv
+2,8,25,pagerank,2,1534,Futari wa Precure: Splash☆Star,tv,0.046332212917549305,amplo_tv
+2,8,25,pagerank,3,3692,Yes! Precure 5 GoGo!,tv,0.046332212917549305,amplo_tv
+2,8,25,pagerank,4,603,Futari wa Precure,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,5,1929,Futari wa Precure: Max Heart,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,6,5684,Fresh Precure!,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,7,7645,Heartcatch Precure!,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,8,9893,Suite Precure♪,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,9,12191,Smile Precure!,tv,0.04240053994395624,amplo_tv
+2,8,25,pagerank,10,16419,Dokidoki! Precure,tv,0.04240053994395624,amplo_tv
+3,0,23,grau,1,80,Kidou Senshi Gundam,tv,15.0,amplo_tv
+3,0,23,grau,2,31251,Kidou Senshi Gundam: Tekketsu no Orphans,tv,3.0,amplo_tv
+3,0,23,grau,3,85,Kidou Senshi Zeta Gundam,tv,2.0,amplo_tv
+3,0,23,grau,4,89,Kidou Senshi Victory Gundam,tv,2.0,amplo_tv
+3,0,23,grau,5,93,Kidou Senshi Gundam SEED,tv,2.0,amplo_tv
+3,0,23,grau,6,95,Turn A Gundam,tv,2.0,amplo_tv
+3,0,23,grau,7,2581,Kidou Senshi Gundam 00,tv,2.0,amplo_tv
+3,0,23,grau,8,19319,Gundam Build Fighters,tv,2.0,amplo_tv
+3,0,23,grau,9,23259,Gundam: G no Reconguista,tv,2.0,amplo_tv
+3,0,23,grau,10,33051,Kidou Senshi Gundam: Tekketsu no Orphans 2nd Season,tv,2.0,amplo_tv
+3,0,23,intermediacao,1,80,Kidou Senshi Gundam,tv,0.9545454545454546,amplo_tv
+3,0,23,intermediacao,2,31251,Kidou Senshi Gundam: Tekketsu no Orphans,tv,0.17316017316017315,amplo_tv
+3,0,23,intermediacao,3,85,Kidou Senshi Zeta Gundam,tv,0.09090909090909091,amplo_tv
+3,0,23,intermediacao,4,93,Kidou Senshi Gundam SEED,tv,0.09090909090909091,amplo_tv
+3,0,23,intermediacao,5,2581,Kidou Senshi Gundam 00,tv,0.09090909090909091,amplo_tv
+3,0,23,intermediacao,6,49828,Kidou Senshi Gundam: Suisei no Majo,tv,0.09090909090909091,amplo_tv
+3,0,23,intermediacao,7,95,Turn A Gundam,tv,0.04329004329004329,amplo_tv
+3,0,23,intermediacao,8,23259,Gundam: G no Reconguista,tv,0.04329004329004329,amplo_tv
+3,0,23,intermediacao,9,89,Kidou Senshi Victory Gundam,tv,0.0021645021645021645,amplo_tv
+3,0,23,intermediacao,10,86,Kidou Senshi Gundam ZZ,tv,0.0,amplo_tv
+3,0,23,proximidade,1,80,Kidou Senshi Gundam,tv,0.7586206896551724,amplo_tv
+3,0,23,proximidade,2,31251,Kidou Senshi Gundam: Tekketsu no Orphans,tv,0.4782608695652174,amplo_tv
+3,0,23,proximidade,3,85,Kidou Senshi Zeta Gundam,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,4,93,Kidou Senshi Gundam SEED,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,5,95,Turn A Gundam,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,6,2581,Kidou Senshi Gundam 00,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,7,23259,Gundam: G no Reconguista,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,8,49828,Kidou Senshi Gundam: Suisei no Majo,tv,0.4583333333333333,amplo_tv
+3,0,23,proximidade,9,19319,Gundam Build Fighters,tv,0.4489795918367347,amplo_tv
+3,0,23,proximidade,10,37245,Gundam Build Divers,tv,0.4489795918367347,amplo_tv
+3,0,23,pagerank,1,80,Kidou Senshi Gundam,tv,0.27258989188969057,amplo_tv
+3,0,23,pagerank,2,31251,Kidou Senshi Gundam: Tekketsu no Orphans,tv,0.05439064629895335,amplo_tv
+3,0,23,pagerank,3,85,Kidou Senshi Zeta Gundam,tv,0.04307226369780642,amplo_tv
+3,0,23,pagerank,4,93,Kidou Senshi Gundam SEED,tv,0.04307226369780642,amplo_tv
+3,0,23,pagerank,5,2581,Kidou Senshi Gundam 00,tv,0.04307226369780642,amplo_tv
+3,0,23,pagerank,6,49828,Kidou Senshi Gundam: Suisei no Majo,tv,0.04307226369780642,amplo_tv
+3,0,23,pagerank,7,89,Kidou Senshi Victory Gundam,tv,0.0394439329810244,amplo_tv
+3,0,23,pagerank,8,95,Turn A Gundam,tv,0.03873294607681174,amplo_tv
+3,0,23,pagerank,9,23259,Gundam: G no Reconguista,tv,0.03873294607681174,amplo_tv
+3,0,23,pagerank,10,19319,Gundam Build Fighters,tv,0.03820648741260045,amplo_tv
+4,89,14,grau,1,9539,Cardfight!! Vanguard,tv,4.0,amplo_tv
+4,89,14,grau,2,27815,Cardfight!! Vanguard G,tv,3.0,amplo_tv
+4,89,14,grau,3,37476,Cardfight!! Vanguard (2018),tv,3.0,amplo_tv
+4,89,14,grau,4,38199,Bermuda Triangle: Colorful Pastrale,tv,3.0,amplo_tv
+4,89,14,grau,5,13145,Cardfight!! Vanguard: Asia Circuit-hen,tv,2.0,amplo_tv
+4,89,14,grau,6,15611,Cardfight!! Vanguard: Link Joker-hen,tv,2.0,amplo_tv
+4,89,14,grau,7,21729,Cardfight!! Vanguard: Legion Mate-hen,tv,2.0,amplo_tv
+4,89,14,grau,8,31196,Cardfight!! Vanguard G: GIRS Crisis-hen,tv,2.0,amplo_tv
+4,89,14,grau,9,32802,Cardfight!! Vanguard G: Stride Gate-hen,tv,2.0,amplo_tv
+4,89,14,grau,10,34077,Cardfight!! Vanguard G Next,tv,2.0,amplo_tv
+4,89,14,intermediacao,1,27815,Cardfight!! Vanguard G,tv,0.532051282051282,amplo_tv
+4,89,14,intermediacao,2,38199,Bermuda Triangle: Colorful Pastrale,tv,0.40384615384615385,amplo_tv
+4,89,14,intermediacao,3,31196,Cardfight!! Vanguard G: GIRS Crisis-hen,tv,0.3846153846153846,amplo_tv
+4,89,14,intermediacao,4,9539,Cardfight!! Vanguard,tv,0.28205128205128205,amplo_tv
+4,89,14,intermediacao,5,32802,Cardfight!! Vanguard G: Stride Gate-hen,tv,0.28205128205128205,amplo_tv
+4,89,14,intermediacao,6,37476,Cardfight!! Vanguard (2018),tv,0.28205128205128205,amplo_tv
+4,89,14,intermediacao,7,34077,Cardfight!! Vanguard G Next,tv,0.15384615384615385,amplo_tv
+4,89,14,intermediacao,8,39244,Cardfight!! Vanguard: Zoku Koukousei-hen,tv,0.15384615384615385,amplo_tv
+4,89,14,intermediacao,9,21729,Cardfight!! Vanguard: Legion Mate-hen,tv,0.10256410256410256,amplo_tv
+4,89,14,intermediacao,10,13145,Cardfight!! Vanguard: Asia Circuit-hen,tv,0.08333333333333333,amplo_tv
+4,89,14,proximidade,1,27815,Cardfight!! Vanguard G,tv,0.41935483870967744,amplo_tv
+4,89,14,proximidade,2,38199,Bermuda Triangle: Colorful Pastrale,tv,0.41935483870967744,amplo_tv
+4,89,14,proximidade,3,9539,Cardfight!! Vanguard,tv,0.38235294117647056,amplo_tv
+4,89,14,proximidade,4,37476,Cardfight!! Vanguard (2018),tv,0.37142857142857144,amplo_tv
+4,89,14,proximidade,5,31196,Cardfight!! Vanguard G: GIRS Crisis-hen,tv,0.35135135135135137,amplo_tv
+4,89,14,proximidade,6,21729,Cardfight!! Vanguard: Legion Mate-hen,tv,0.3333333333333333,amplo_tv
+4,89,14,proximidade,7,13145,Cardfight!! Vanguard: Asia Circuit-hen,tv,0.30952380952380953,amplo_tv
+4,89,14,proximidade,8,15611,Cardfight!! Vanguard: Link Joker-hen,tv,0.30952380952380953,amplo_tv
+4,89,14,proximidade,9,32802,Cardfight!! Vanguard G: Stride Gate-hen,tv,0.28888888888888886,amplo_tv
+4,89,14,proximidade,10,39244,Cardfight!! Vanguard: Zoku Koukousei-hen,tv,0.28888888888888886,amplo_tv
+4,89,14,pagerank,1,9539,Cardfight!! Vanguard,tv,0.11937796135511529,amplo_tv
+4,89,14,pagerank,2,27815,Cardfight!! Vanguard G,tv,0.09203962364122983,amplo_tv
+4,89,14,pagerank,3,37476,Cardfight!! Vanguard (2018),tv,0.09146893205525396,amplo_tv
+4,89,14,pagerank,4,38199,Bermuda Triangle: Colorful Pastrale,tv,0.0880766829661232,amplo_tv
+4,89,14,pagerank,5,34077,Cardfight!! Vanguard G Next,tv,0.08006074713994266,amplo_tv
+4,89,14,pagerank,6,32802,Cardfight!! Vanguard G: Stride Gate-hen,tv,0.0736851095364969,amplo_tv
+4,89,14,pagerank,7,39244,Cardfight!! Vanguard: Zoku Koukousei-hen,tv,0.07160508421183544,amplo_tv
+4,89,14,pagerank,8,31196,Cardfight!! Vanguard G: GIRS Crisis-hen,tv,0.06810962484672843,amplo_tv
+4,89,14,pagerank,9,15611,Cardfight!! Vanguard: Link Joker-hen,tv,0.06526150683467975,amplo_tv
+4,89,14,pagerank,10,21729,Cardfight!! Vanguard: Legion Mate-hen,tv,0.06452884137217078,amplo_tv
+5,15,13,grau,1,356,Fate/stay night,tv,6.0,amplo_tv
+5,15,13,grau,2,11741,Fate/Zero 2nd Season,tv,2.0,amplo_tv
+5,15,13,grau,3,14829,Fate/kaleid liner Prisma☆Illya,tv,2.0,amplo_tv
+5,15,13,grau,4,20509,Fate/kaleid liner Prisma☆Illya 2wei!,tv,2.0,amplo_tv
+5,15,13,grau,5,22297,Fate/stay night: Unlimited Blade Works,tv,2.0,amplo_tv
+5,15,13,grau,6,27525,Fate/kaleid liner Prisma☆Illya 2wei Herz!,tv,2.0,amplo_tv
+5,15,13,grau,7,33047,Fate/Extra: Last Encore,tv,2.0,amplo_tv
+5,15,13,grau,8,10087,Fate/Zero,tv,1.0,amplo_tv
+5,15,13,grau,9,28701,Fate/stay night: Unlimited Blade Works 2nd Season,tv,1.0,amplo_tv
+5,15,13,grau,10,31706,Fate/kaleid liner Prisma☆Illya 3rei!!,tv,1.0,amplo_tv
+5,15,13,intermediacao,1,356,Fate/stay night,tv,0.8636363636363636,amplo_tv
+5,15,13,intermediacao,2,14829,Fate/kaleid liner Prisma☆Illya,tv,0.4090909090909091,amplo_tv
+5,15,13,intermediacao,3,20509,Fate/kaleid liner Prisma☆Illya 2wei!,tv,0.30303030303030304,amplo_tv
+5,15,13,intermediacao,4,11741,Fate/Zero 2nd Season,tv,0.16666666666666669,amplo_tv
+5,15,13,intermediacao,5,22297,Fate/stay night: Unlimited Blade Works,tv,0.16666666666666669,amplo_tv
+5,15,13,intermediacao,6,27525,Fate/kaleid liner Prisma☆Illya 2wei Herz!,tv,0.16666666666666669,amplo_tv
+5,15,13,intermediacao,7,33047,Fate/Extra: Last Encore,tv,0.16666666666666669,amplo_tv
+5,15,13,intermediacao,8,10087,Fate/Zero,tv,0.0,amplo_tv
+5,15,13,intermediacao,9,28701,Fate/stay night: Unlimited Blade Works 2nd Season,tv,0.0,amplo_tv
+5,15,13,intermediacao,10,31706,Fate/kaleid liner Prisma☆Illya 3rei!!,tv,0.0,amplo_tv
+5,15,13,proximidade,1,356,Fate/stay night,tv,0.5714285714285714,amplo_tv
+5,15,13,proximidade,2,14829,Fate/kaleid liner Prisma☆Illya,tv,0.46153846153846156,amplo_tv
+5,15,13,proximidade,3,11741,Fate/Zero 2nd Season,tv,0.4,amplo_tv
+5,15,13,proximidade,4,22297,Fate/stay night: Unlimited Blade Works,tv,0.4,amplo_tv
+5,15,13,proximidade,5,33047,Fate/Extra: Last Encore,tv,0.4,amplo_tv
+5,15,13,proximidade,6,34662,Fate/Apocrypha,tv,0.375,amplo_tv
+5,15,13,proximidade,7,55830,Fate/strange Fake,tv,0.375,amplo_tv
+5,15,13,proximidade,8,20509,Fate/kaleid liner Prisma☆Illya 2wei!,tv,0.36363636363636365,amplo_tv
+5,15,13,proximidade,9,10087,Fate/Zero,tv,0.2926829268292683,amplo_tv
+5,15,13,proximidade,10,28701,Fate/stay night: Unlimited Blade Works 2nd Season,tv,0.2926829268292683,amplo_tv
+5,15,13,pagerank,1,356,Fate/stay night,tv,0.22475026080517468,amplo_tv
+5,15,13,pagerank,2,27525,Fate/kaleid liner Prisma☆Illya 2wei Herz!,tv,0.08819736313603098,amplo_tv
+5,15,13,pagerank,3,11741,Fate/Zero 2nd Season,tv,0.08326619210365034,amplo_tv
+5,15,13,pagerank,4,22297,Fate/stay night: Unlimited Blade Works,tv,0.08326619210365034,amplo_tv
+5,15,13,pagerank,5,33047,Fate/Extra: Last Encore,tv,0.08326619210365034,amplo_tv
+5,15,13,pagerank,6,20509,Fate/kaleid liner Prisma☆Illya 2wei!,tv,0.08232802376943579,amplo_tv
+5,15,13,pagerank,7,14829,Fate/kaleid liner Prisma☆Illya,tv,0.07836836855830374,amplo_tv
+5,15,13,pagerank,8,31706,Fate/kaleid liner Prisma☆Illya 3rei!!,tv,0.04902190533623388,amplo_tv
+5,15,13,pagerank,9,10087,Fate/Zero,tv,0.04692615285566135,amplo_tv
+5,15,13,pagerank,10,28701,Fate/stay night: Unlimited Blade Works 2nd Season,tv,0.04692615285566135,amplo_tv
+1,0,62,grau,1,36451,Still,music,2.0,estrito
+1,0,62,grau,2,36594,Brilliant Better,music,2.0,estrito
+1,0,62,grau,3,36595,Fortissimo Bell,music,2.0,estrito
+1,0,62,grau,4,36596,Watashi no Naka no Gensou-teki Sekaikan Oyobi Sono Kengen wo Souki Saseta Aru Genjitsu de no Dekigoto ni Kansuru Ichi Kousatsu,music,2.0,estrito
+1,0,62,grau,5,36597,Detarame Rock & Roll Theory,music,2.0,estrito
+1,0,62,grau,6,36598,Heart Beat,music,2.0,estrito
+1,0,62,grau,7,36599,Muteki We Are One!!,music,2.0,estrito
+1,0,62,grau,8,36600,Dokidoki Dream!!!,music,2.0,estrito
+1,0,62,grau,9,36601,Moushin Soloist Life!,music,2.0,estrito
+1,0,62,grau,10,36602,My Dearest Song,music,2.0,estrito
+1,0,62,intermediacao,1,39793,Ever Green Never End,music,0.5081967213114754,estrito
+1,0,62,intermediacao,2,40140,Issei Kiyuukyoku: Divertimento,music,0.5081967213114754,estrito
+1,0,62,intermediacao,3,39684,Sayonara Freeway,music,0.507103825136612,estrito
+1,0,62,intermediacao,4,40222,Agitation!,music,0.507103825136612,estrito
+1,0,62,intermediacao,5,39211,Fire Me Up,music,0.5049180327868853,estrito
+1,0,62,intermediacao,6,40360,Shout Our Evidence!,music,0.5049180327868853,estrito
+1,0,62,intermediacao,7,39001,Light Speed Days,music,0.5016393442622951,estrito
+1,0,62,intermediacao,8,41090,"""Star""t",music,0.5016393442622951,estrito
+1,0,62,intermediacao,9,38809,Black'n White Jammin' Cats,music,0.4972677595628415,estrito
+1,0,62,intermediacao,10,41091,Tanitsu Shikousei Overbloom,music,0.4972677595628415,estrito
+1,0,62,proximidade,1,39793,Ever Green Never End,music,0.06347554630593132,estrito
+1,0,62,proximidade,2,40140,Issei Kiyuukyoku: Divertimento,music,0.06347554630593132,estrito
+1,0,62,proximidade,3,39684,Sayonara Freeway,music,0.06334371754932502,estrito
+1,0,62,proximidade,4,40222,Agitation!,music,0.06334371754932502,estrito
+1,0,62,proximidade,5,39211,Fire Me Up,music,0.06308169596690796,estrito
+1,0,62,proximidade,6,40360,Shout Our Evidence!,music,0.06308169596690796,estrito
+1,0,62,proximidade,7,39001,Light Speed Days,music,0.06269270298047276,estrito
+1,0,62,proximidade,8,41090,"""Star""t",music,0.06269270298047276,estrito
+1,0,62,proximidade,9,38809,Black'n White Jammin' Cats,music,0.06218144750254842,estrito
+1,0,62,proximidade,10,41091,Tanitsu Shikousei Overbloom,music,0.06218144750254842,estrito
+1,0,62,pagerank,1,36594,Brilliant Better,music,0.018687653887399746,estrito
+1,0,62,pagerank,2,53736,Chou Rock The Party,music,0.018687653887399746,estrito
+1,0,62,pagerank,3,36595,Fortissimo Bell,music,0.017551025235857297,estrito
+1,0,62,pagerank,4,52544,Shikisai Kajou no Diary Music,music,0.017551025235857297,estrito
+1,0,62,pagerank,5,36596,Watashi no Naka no Gensou-teki Sekaikan Oyobi Sono Kengen wo Souki Saseta Aru Genjitsu de no Dekigoto ni Kansuru Ichi Kousatsu,music,0.016923083887788504,estrito
+1,0,62,pagerank,6,52543,Kotoba Uta,music,0.016923083887788504,estrito
+1,0,62,pagerank,7,36597,Detarame Rock & Roll Theory,music,0.016568928998582262,estrito
+1,0,62,pagerank,8,52542,Forever and...,music,0.016568928998582262,estrito
+1,0,62,pagerank,9,36598,Heart Beat,music,0.016375910925691402,estrito
+1,0,62,pagerank,10,52541,Starting Over,music,0.016375910925691402,estrito
+2,1,32,grau,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,4.0,estrito
+2,1,32,grau,2,43994,Xi Yangyang Yu Hui Tailang: Xiha Chuang Shijie,tv,3.0,estrito
+2,1,32,grau,3,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,3.0,estrito
+2,1,32,grau,4,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,3.0,estrito
+2,1,32,grau,5,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,3.0,estrito
+2,1,32,grau,6,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,3.0,estrito
+2,1,32,grau,7,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,2.0,estrito
+2,1,32,grau,8,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,2.0,estrito
+2,1,32,grau,9,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,2.0,estrito
+2,1,32,grau,10,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,2.0,estrito
+2,1,32,intermediacao,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.5204301075268817,estrito
+2,1,32,intermediacao,2,43994,Xi Yangyang Yu Hui Tailang: Xiha Chuang Shijie,tv,0.5032258064516129,estrito
+2,1,32,intermediacao,3,43993,Xi Yangyang Yu Hui Tailang: Yuanshi Shijie Lixian Ji,tv,0.49032258064516127,estrito
+2,1,32,intermediacao,4,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.4774193548387097,estrito
+2,1,32,intermediacao,5,43992,Xi Yangyang Yu Hui Tailang: Mama Le Fengkuang,tv,0.4731182795698925,estrito
+2,1,32,intermediacao,6,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,0.45161290322580644,estrito
+2,1,32,intermediacao,7,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,0.45161290322580644,estrito
+2,1,32,intermediacao,8,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.443010752688172,estrito
+2,1,32,intermediacao,9,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,0.4258064516129032,estrito
+2,1,32,intermediacao,10,43989,Xi Yangyang Yu Hui Tailang: Lan Yangyang Dang Dachu,tv,0.3956989247311828,estrito
+2,1,32,proximidade,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.16145833333333334,estrito
+2,1,32,proximidade,2,43994,Xi Yangyang Yu Hui Tailang: Xiha Chuang Shijie,tv,0.15897435897435896,estrito
+2,1,32,proximidade,3,43997,Xi Yangyang Yu Hui Tailang: Faming Da Zuozhan,tv,0.15816326530612246,estrito
+2,1,32,proximidade,4,43998,Xi Yangyang Yu Hui Tailang: Qihuan Tiankong Dao,tv,0.15816326530612246,estrito
+2,1,32,proximidade,5,43999,Xi Yangyang Yu Hui Tailang: Yang Cun Shouhuzhe,tv,0.155,estrito
+2,1,32,proximidade,6,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,0.155,estrito
+2,1,32,proximidade,7,43993,Xi Yangyang Yu Hui Tailang: Yuanshi Shijie Lixian Ji,tv,0.15422885572139303,estrito
+2,1,32,proximidade,8,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.15196078431372548,estrito
+2,1,32,proximidade,9,43995,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Zhentan,tv,0.14903846153846154,estrito
+2,1,32,proximidade,10,43992,Xi Yangyang Yu Hui Tailang: Mama Le Fengkuang,tv,0.14832535885167464,estrito
+2,1,32,pagerank,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.04927484047614149,estrito
+2,1,32,pagerank,2,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,0.042648980455040494,estrito
+2,1,32,pagerank,3,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.04243204392346121,estrito
+2,1,32,pagerank,4,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,0.041089495744543944,estrito
+2,1,32,pagerank,5,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.03984364948020515,estrito
+2,1,32,pagerank,6,43994,Xi Yangyang Yu Hui Tailang: Xiha Chuang Shijie,tv,0.0380831196069366,estrito
+2,1,32,pagerank,7,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.03619627432431101,estrito
+2,1,32,pagerank,8,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.03399881670682196,estrito
+2,1,32,pagerank,9,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,0.03276736487601477,estrito
+2,1,32,pagerank,10,61954,Xi Yangyang Yu Hui Tailang: Kuang Ye Xin Yuzhou,tv,0.032495026555233064,estrito
+3,2,28,grau,1,48217,Byeonsinjadongcha Tobot,tv,2.0,estrito
+3,2,28,grau,2,62449,Tobot: Daedosiui Yeongungdeul,tv,2.0,estrito
+3,2,28,grau,3,62450,Tobot: Daedosiui Yeongungdeul Part 2,tv,2.0,estrito
+3,2,28,grau,4,62451,Tobot: Daedosiui Yeongungdeul Part 3,tv,2.0,estrito
+3,2,28,grau,5,62452,Tobot: Daedosiui Yeongungdeul Season 2,tv,2.0,estrito
+3,2,28,grau,6,62453,Tobot: Daedosiui Yeongungdeul Season 2 Part 2,tv,2.0,estrito
+3,2,28,grau,7,62454,Tobot: Daedosiui Yeongungdeul Season 2 Part 3,tv,2.0,estrito
+3,2,28,grau,8,62455,Tobot: Daedosiui Yeongungdeul Season 3,tv,2.0,estrito
+3,2,28,grau,9,62456,Tobot: Daedosiui Yeongungdeul Season 3 Part 2,tv,2.0,estrito
+3,2,28,grau,10,62757,Byeonsinjadongcha Tobot 2nd Season,tv,2.0,estrito
+3,2,28,intermediacao,1,62760,Byeonsinjadongcha Tobot 5th Season,tv,0.5185185185185185,estrito
+3,2,28,intermediacao,2,62761,Byeonsinjadongcha Tobot 6th Season,tv,0.5185185185185185,estrito
+3,2,28,intermediacao,3,62759,Byeonsinjadongcha Tobot 4th Season,tv,0.5128205128205129,estrito
+3,2,28,intermediacao,4,62762,Byeonsinjadongcha Tobot 7th Season,tv,0.5128205128205129,estrito
+3,2,28,intermediacao,5,62758,Byeonsinjadongcha Tobot 3rd Season,tv,0.5014245014245015,estrito
+3,2,28,intermediacao,6,62763,Byeonsinjadongcha Tobot 8th Season,tv,0.5014245014245015,estrito
+3,2,28,intermediacao,7,62757,Byeonsinjadongcha Tobot 2nd Season,tv,0.48433048433048437,estrito
+3,2,28,intermediacao,8,62764,Byeonsinjadongcha Tobot 9th Season,tv,0.48433048433048437,estrito
+3,2,28,intermediacao,9,48217,Byeonsinjadongcha Tobot,tv,0.46153846153846156,estrito
+3,2,28,intermediacao,10,62765,Byeonsinjadongcha Tobot 10th Season,tv,0.46153846153846156,estrito
+3,2,28,proximidade,1,62760,Byeonsinjadongcha Tobot 5th Season,tv,0.1377551020408163,estrito
+3,2,28,proximidade,2,62761,Byeonsinjadongcha Tobot 6th Season,tv,0.1377551020408163,estrito
+3,2,28,proximidade,3,62759,Byeonsinjadongcha Tobot 4th Season,tv,0.13636363636363635,estrito
+3,2,28,proximidade,4,62762,Byeonsinjadongcha Tobot 7th Season,tv,0.13636363636363635,estrito
+3,2,28,proximidade,5,62758,Byeonsinjadongcha Tobot 3rd Season,tv,0.13366336633663367,estrito
+3,2,28,proximidade,6,62763,Byeonsinjadongcha Tobot 8th Season,tv,0.13366336633663367,estrito
+3,2,28,proximidade,7,62757,Byeonsinjadongcha Tobot 2nd Season,tv,0.12980769230769232,estrito
+3,2,28,proximidade,8,62764,Byeonsinjadongcha Tobot 9th Season,tv,0.12980769230769232,estrito
+3,2,28,proximidade,9,48217,Byeonsinjadongcha Tobot,tv,0.125,estrito
+3,2,28,proximidade,10,62765,Byeonsinjadongcha Tobot 10th Season,tv,0.125,estrito
+3,2,28,pagerank,1,62456,Tobot: Daedosiui Yeongungdeul Season 3 Part 2,tv,0.041375222872704634,estrito
+3,2,28,pagerank,2,62774,Byeonsinjadongcha Tobot 18th Season,tv,0.041375222872704634,estrito
+3,2,28,pagerank,3,62455,Tobot: Daedosiui Yeongungdeul Season 3,tv,0.03886705589068307,estrito
+3,2,28,pagerank,4,62773,Byeonsinjadongcha Tobot 17th Season,tv,0.03886705589068307,estrito
+3,2,28,pagerank,5,62454,Tobot: Daedosiui Yeongungdeul Season 2 Part 3,tv,0.03746842059297957,estrito
+3,2,28,pagerank,6,62772,Byeonsinjadongcha Tobot 16th Season,tv,0.03746842059297957,estrito
+3,2,28,pagerank,7,62453,Tobot: Daedosiui Yeongungdeul Season 2 Part 2,tv,0.036691914725937746,estrito
+3,2,28,pagerank,8,62771,Byeonsinjadongcha Tobot 15th Season,tv,0.036691914725937746,estrito
+3,2,28,pagerank,9,62452,Tobot: Daedosiui Yeongungdeul Season 2,tv,0.03625762325983612,estrito
+3,2,28,pagerank,10,62769,Byeonsinjadongcha Tobot 14th Season,tv,0.03625762325983612,estrito
+4,3,24,grau,1,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,4.0,estrito
+4,3,24,grau,2,85,Kidou Senshi Zeta Gundam,tv,4.0,estrito
+4,3,24,grau,3,88,Kidou Senshi Gundam F91,movie,4.0,estrito
+4,3,24,grau,4,1967,Kidou Senshi Z Gundam I: Hoshi wo Tsugu Mono,movie,4.0,estrito
+4,3,24,grau,5,6336,Kidou Senshi Gundam Unicorn,ova,4.0,estrito
+4,3,24,grau,6,80,Kidou Senshi Gundam,tv,3.0,estrito
+4,3,24,grau,7,87,Kidou Senshi Gundam: Gyakushuu no Char,movie,3.0,estrito
+4,3,24,grau,8,89,Kidou Senshi Victory Gundam,tv,3.0,estrito
+4,3,24,grau,9,1092,Kidou Senshi Gundam III: Meguriai Sora-hen,movie,3.0,estrito
+4,3,24,grau,10,86,Kidou Senshi Gundam ZZ,tv,2.0,estrito
+4,3,24,intermediacao,1,6336,Kidou Senshi Gundam Unicorn,ova,0.608695652173913,estrito
+4,3,24,intermediacao,2,87,Kidou Senshi Gundam: Gyakushuu no Char,movie,0.5652173913043478,estrito
+4,3,24,intermediacao,3,85,Kidou Senshi Zeta Gundam,tv,0.5158102766798419,estrito
+4,3,24,intermediacao,4,86,Kidou Senshi Gundam ZZ,tv,0.5138339920948616,estrito
+4,3,24,intermediacao,5,88,Kidou Senshi Gundam F91,movie,0.31225296442687744,estrito
+4,3,24,intermediacao,6,37764,Kidou Senshi Gundam NT,movie,0.23715415019762845,estrito
+4,3,24,intermediacao,7,1092,Kidou Senshi Gundam III: Meguriai Sora-hen,movie,0.225296442687747,estrito
+4,3,24,intermediacao,8,1967,Kidou Senshi Z Gundam I: Hoshi wo Tsugu Mono,movie,0.18379446640316205,estrito
+4,3,24,intermediacao,9,89,Kidou Senshi Victory Gundam,tv,0.16996047430830039,estrito
+4,3,24,intermediacao,10,37765,Kidou Senshi Gundam: Senkou no Hathaway,movie,0.1660079051383399,estrito
+4,3,24,proximidade,1,87,Kidou Senshi Gundam: Gyakushuu no Char,movie,0.3108108108108108,estrito
+4,3,24,proximidade,2,86,Kidou Senshi Gundam ZZ,tv,0.3026315789473684,estrito
+4,3,24,proximidade,3,6336,Kidou Senshi Gundam Unicorn,ova,0.3026315789473684,estrito
+4,3,24,proximidade,4,85,Kidou Senshi Zeta Gundam,tv,0.2875,estrito
+4,3,24,proximidade,5,88,Kidou Senshi Gundam F91,movie,0.25842696629213485,estrito
+4,3,24,proximidade,6,1092,Kidou Senshi Gundam III: Meguriai Sora-hen,movie,0.25,estrito
+4,3,24,proximidade,7,37764,Kidou Senshi Gundam NT,movie,0.25,estrito
+4,3,24,proximidade,8,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,0.24731182795698925,estrito
+4,3,24,proximidade,9,35224,Kidou Senshi Gundam: Twilight Axis,ona,0.24731182795698925,estrito
+4,3,24,proximidade,10,80,Kidou Senshi Gundam,tv,0.24468085106382978,estrito
+4,3,24,pagerank,1,88,Kidou Senshi Gundam F91,movie,0.07223330614962364,estrito
+4,3,24,pagerank,2,6336,Kidou Senshi Gundam Unicorn,ova,0.06878562786425106,estrito
+4,3,24,pagerank,3,1967,Kidou Senshi Z Gundam I: Hoshi wo Tsugu Mono,movie,0.06325516952309583,estrito
+4,3,24,pagerank,4,84,Kidou Senshi Gundam 0083: Stardust Memory,ova,0.06230241126218967,estrito
+4,3,24,pagerank,5,89,Kidou Senshi Victory Gundam,tv,0.062169534437189373,estrito
+4,3,24,pagerank,6,85,Kidou Senshi Zeta Gundam,tv,0.06128930926517048,estrito
+4,3,24,pagerank,7,87,Kidou Senshi Gundam: Gyakushuu no Char,movie,0.05380876698525557,estrito
+4,3,24,pagerank,8,1092,Kidou Senshi Gundam III: Meguriai Sora-hen,movie,0.04979703668853244,estrito
+4,3,24,pagerank,9,38716,Kidou Senshi Gundam: Senkou no Hathaway - Circe no Majo,movie,0.046386247172688286,estrito
+4,3,24,pagerank,10,80,Kidou Senshi Gundam,tv,0.04595518440889309,estrito
+5,4,20,grau,1,4443,Duel Masters Charge,tv,2.0,estrito
+5,4,20,grau,2,4444,Zero Duel Masters,tv,2.0,estrito
+5,4,20,grau,3,10524,Duel Masters Victory,tv,2.0,estrito
+5,4,20,grau,4,10526,Duel Masters Zero,tv,2.0,estrito
+5,4,20,grau,5,10527,Duel Masters Cross,tv,2.0,estrito
+5,4,20,grau,6,10528,Duel Masters Cross Shock,tv,2.0,estrito
+5,4,20,grau,7,21997,Duel Masters Victory V,tv,2.0,estrito
+5,4,20,grau,8,21999,Duel Masters Victory V3,tv,2.0,estrito
+5,4,20,grau,9,23409,Duel Masters VS,tv,2.0,estrito
+5,4,20,grau,10,29687,Duel Masters VSR,tv,2.0,estrito
+5,4,20,intermediacao,1,23409,Duel Masters VS,tv,0.5263157894736842,estrito
+5,4,20,intermediacao,2,29687,Duel Masters VSR,tv,0.5263157894736842,estrito
+5,4,20,intermediacao,3,21999,Duel Masters Victory V3,tv,0.5146198830409356,estrito
+5,4,20,intermediacao,4,32582,Duel Masters VSRF,tv,0.5146198830409356,estrito
+5,4,20,intermediacao,5,21997,Duel Masters Victory V,tv,0.49122807017543857,estrito
+5,4,20,intermediacao,6,34905,Duel Masters (2017),tv,0.49122807017543857,estrito
+5,4,20,intermediacao,7,10524,Duel Masters Victory,tv,0.45614035087719296,estrito
+5,4,20,intermediacao,8,37484,Duel Masters!,tv,0.45614035087719296,estrito
+5,4,20,intermediacao,9,10528,Duel Masters Cross Shock,tv,0.4093567251461988,estrito
+5,4,20,intermediacao,10,39039,Duel Masters!!,tv,0.4093567251461988,estrito
+5,4,20,proximidade,1,23409,Duel Masters VS,tv,0.19,estrito
+5,4,20,proximidade,2,29687,Duel Masters VSR,tv,0.19,estrito
+5,4,20,proximidade,3,21999,Duel Masters Victory V3,tv,0.18627450980392157,estrito
+5,4,20,proximidade,4,32582,Duel Masters VSRF,tv,0.18627450980392157,estrito
+5,4,20,proximidade,5,21997,Duel Masters Victory V,tv,0.1792452830188679,estrito
+5,4,20,proximidade,6,34905,Duel Masters (2017),tv,0.1792452830188679,estrito
+5,4,20,proximidade,7,10524,Duel Masters Victory,tv,0.16964285714285715,estrito
+5,4,20,proximidade,8,37484,Duel Masters!,tv,0.16964285714285715,estrito
+5,4,20,proximidade,9,10528,Duel Masters Cross Shock,tv,0.15833333333333333,estrito
+5,4,20,proximidade,10,39039,Duel Masters!!,tv,0.15833333333333333,estrito
+5,4,20,pagerank,1,4443,Duel Masters Charge,tv,0.057926119511365004,estrito
+5,4,20,pagerank,2,52460,Duel Masters Win,tv,0.057926119511365004,estrito
+5,4,20,pagerank,3,4444,Zero Duel Masters,tv,0.05441422855961764,estrito
+5,4,20,pagerank,4,51037,Duel Masters King Max,tv,0.05441422855961764,estrito
+5,4,20,pagerank,5,10526,Duel Masters Zero,tv,0.05245734353657548,estrito
+5,4,20,pagerank,6,46652,Duel Masters King!,tv,0.05245734353657548,estrito
+5,4,20,pagerank,7,10527,Duel Masters Cross,tv,0.05137048851726371,estrito
+5,4,20,pagerank,8,41529,Duel Masters King,tv,0.05137048851726371,estrito
+5,4,20,pagerank,9,10528,Duel Masters Cross Shock,tv,0.050764880552029296,estrito
+5,4,20,pagerank,10,39039,Duel Masters!!,tv,0.050764880552029296,estrito
+1,1,18,grau,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,3.0,estrito_tv
+1,1,18,grau,2,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,3.0,estrito_tv
+1,1,18,grau,3,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,3.0,estrito_tv
+1,1,18,grau,4,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,3.0,estrito_tv
+1,1,18,grau,5,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,3.0,estrito_tv
+1,1,18,grau,6,43997,Xi Yangyang Yu Hui Tailang: Faming Da Zuozhan,tv,2.0,estrito_tv
+1,1,18,grau,7,43998,Xi Yangyang Yu Hui Tailang: Qihuan Tiankong Dao,tv,2.0,estrito_tv
+1,1,18,grau,8,43999,Xi Yangyang Yu Hui Tailang: Yang Cun Shouhuzhe,tv,2.0,estrito_tv
+1,1,18,grau,9,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,2.0,estrito_tv
+1,1,18,grau,10,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,2.0,estrito_tv
+1,1,18,intermediacao,1,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.5882352941176471,estrito_tv
+1,1,18,intermediacao,2,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,0.5514705882352942,estrito_tv
+1,1,18,intermediacao,3,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,0.5147058823529411,estrito_tv
+1,1,18,intermediacao,4,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.5,estrito_tv
+1,1,18,intermediacao,5,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,0.34558823529411764,estrito_tv
+1,1,18,intermediacao,6,43999,Xi Yangyang Yu Hui Tailang: Yang Cun Shouhuzhe,tv,0.1801470588235294,estrito_tv
+1,1,18,intermediacao,7,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,0.1801470588235294,estrito_tv
+1,1,18,intermediacao,8,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.1323529411764706,estrito_tv
+1,1,18,intermediacao,9,60708,Xi Yangyang Yu Hui Tailang: Yong Chuang Siji Cheng,tv,0.1323529411764706,estrito_tv
+1,1,18,intermediacao,10,61954,Xi Yangyang Yu Hui Tailang: Kuang Ye Xin Yuzhou,tv,0.11764705882352941,estrito_tv
+1,1,18,proximidade,1,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.3333333333333333,estrito_tv
+1,1,18,proximidade,2,44002,Xi Yangyang Yu Hui Tailang: Yiguo Da Yingjiu,tv,0.32075471698113206,estrito_tv
+1,1,18,proximidade,3,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,0.32075471698113206,estrito_tv
+1,1,18,proximidade,4,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.2982456140350877,estrito_tv
+1,1,18,proximidade,5,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,0.2786885245901639,estrito_tv
+1,1,18,proximidade,6,60708,Xi Yangyang Yu Hui Tailang: Yong Chuang Siji Cheng,tv,0.26153846153846155,estrito_tv
+1,1,18,proximidade,7,43999,Xi Yangyang Yu Hui Tailang: Yang Cun Shouhuzhe,tv,0.2537313432835821,estrito_tv
+1,1,18,proximidade,8,44000,Xi Yangyang Yu Hui Tailang: Kua Shikong Jiu Bing,tv,0.2537313432835821,estrito_tv
+1,1,18,proximidade,9,49078,Xi Yangyang Yu Hui Tailang: Kuang Chu Shengli,tv,0.2537313432835821,estrito_tv
+1,1,18,proximidade,10,60711,Xi Yangyang Yu Hui Tailang: Fengkuang Chao Neng Ying,tv,0.2328767123287671,estrito_tv
+1,1,18,pagerank,1,43996,Xi Yangyang Yu Hui Tailang: Shenhai Lixian Ji,tv,0.0794618682211538,estrito_tv
+1,1,18,pagerank,2,49079,Xi Yangyang Yu Hui Tailang: Juezhan Ci Shidai,tv,0.07614282908448616,estrito_tv
+1,1,18,pagerank,3,60712,Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu,tv,0.07595347958121247,estrito_tv
+1,1,18,pagerank,4,44001,Xi Yangyang Yu Hui Tailang: Qiqu Waixing Ke,tv,0.07391385209037206,estrito_tv
+1,1,18,pagerank,5,60707,Xi Yangyang Yu Hui Tailang: Qimiao da Yingjiu,tv,0.07333104154799337,estrito_tv
+1,1,18,pagerank,6,61954,Xi Yangyang Yu Hui Tailang: Kuang Ye Xin Yuzhou,tv,0.05782591731725581,estrito_tv
+1,1,18,pagerank,7,60710,Xi Yangyang Yu Hui Tailang: Xin Shijie Qiyu,tv,0.05302916851040895,estrito_tv
+1,1,18,pagerank,8,43997,Xi Yangyang Yu Hui Tailang: Faming Da Zuozhan,tv,0.05283173877822264,estrito_tv
+1,1,18,pagerank,9,43998,Xi Yangyang Yu Hui Tailang: Qihuan Tiankong Dao,tv,0.05283173877822264,estrito_tv
+1,1,18,pagerank,10,60709,Xi Yangyang Yu Hui Tailang: Aoyou Shenmi Yang,tv,0.0527745427361925,estrito_tv
+2,1,13,grau,1,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,2.0,estrito_tv
+2,1,13,grau,2,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,2.0,estrito_tv
+2,1,13,grau,3,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,2.0,estrito_tv
+2,1,13,grau,4,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,2.0,estrito_tv
+2,1,13,grau,5,43986,Xi Yangyang Yu Hui Tailang: Jingji Da Lianmeng,tv,2.0,estrito_tv
+2,1,13,grau,6,43987,Xi Yangyang Yu Hui Tailang: Kaixin Riji,tv,2.0,estrito_tv
+2,1,13,grau,7,43988,Xi Yangyang Yu Hui Tailang: Kaixin Fangshenshi,tv,2.0,estrito_tv
+2,1,13,grau,8,43989,Xi Yangyang Yu Hui Tailang: Lan Yangyang Dang Dachu,tv,2.0,estrito_tv
+2,1,13,grau,9,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,2.0,estrito_tv
+2,1,13,grau,10,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,2.0,estrito_tv
+2,1,13,intermediacao,1,43987,Xi Yangyang Yu Hui Tailang: Kaixin Riji,tv,0.5454545454545454,estrito_tv
+2,1,13,intermediacao,2,43986,Xi Yangyang Yu Hui Tailang: Jingji Da Lianmeng,tv,0.5303030303030303,estrito_tv
+2,1,13,intermediacao,3,43988,Xi Yangyang Yu Hui Tailang: Kaixin Fangshenshi,tv,0.5303030303030303,estrito_tv
+2,1,13,intermediacao,4,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,0.48484848484848486,estrito_tv
+2,1,13,intermediacao,5,43989,Xi Yangyang Yu Hui Tailang: Lan Yangyang Dang Dachu,tv,0.48484848484848486,estrito_tv
+2,1,13,intermediacao,6,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,0.4090909090909091,estrito_tv
+2,1,13,intermediacao,7,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,0.4090909090909091,estrito_tv
+2,1,13,intermediacao,8,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.30303030303030304,estrito_tv
+2,1,13,intermediacao,9,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,0.30303030303030304,estrito_tv
+2,1,13,intermediacao,10,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.16666666666666669,estrito_tv
+2,1,13,proximidade,1,43987,Xi Yangyang Yu Hui Tailang: Kaixin Riji,tv,0.2857142857142857,estrito_tv
+2,1,13,proximidade,2,43986,Xi Yangyang Yu Hui Tailang: Jingji Da Lianmeng,tv,0.27906976744186046,estrito_tv
+2,1,13,proximidade,3,43988,Xi Yangyang Yu Hui Tailang: Kaixin Fangshenshi,tv,0.27906976744186046,estrito_tv
+2,1,13,proximidade,4,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,0.2608695652173913,estrito_tv
+2,1,13,proximidade,5,43989,Xi Yangyang Yu Hui Tailang: Lan Yangyang Dang Dachu,tv,0.2608695652173913,estrito_tv
+2,1,13,proximidade,6,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,0.23529411764705882,estrito_tv
+2,1,13,proximidade,7,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,0.23529411764705882,estrito_tv
+2,1,13,proximidade,8,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.20689655172413793,estrito_tv
+2,1,13,proximidade,9,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,0.20689655172413793,estrito_tv
+2,1,13,proximidade,10,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.1791044776119403,estrito_tv
+2,1,13,pagerank,1,43982,Xi Yangyang Yu Hui Tailang: Yangyang Yundonghui,tv,0.08916266806165123,estrito_tv
+2,1,13,pagerank,2,43992,Xi Yangyang Yu Hui Tailang: Mama Le Fengkuang,tv,0.08916266806165123,estrito_tv
+2,1,13,pagerank,3,43983,Xi Yangyang Yu Hui Tailang: Yangyang Kuaile De Yi Nian,tv,0.08378118944091428,estrito_tv
+2,1,13,pagerank,4,43991,Xi Yangyang Yu Hui Tailang: Yichu Da Maoxian,tv,0.08378118944091428,estrito_tv
+2,1,13,pagerank,5,43984,Xi Yangyang Yu Hui Tai Lang: Qi Si Miao Xiang Xi Yangyang,tv,0.08081815413960403,estrito_tv
+2,1,13,pagerank,6,43990,Xi Yangyang Yu Hui Tailang: Yangyang Xiao Xinyuan,tv,0.08081815413960403,estrito_tv
+2,1,13,pagerank,7,43985,Xi Yangyang Yu Hui Tailang: Gei Kuaile Jiayou,tv,0.07923191846247458,estrito_tv
+2,1,13,pagerank,8,43989,Xi Yangyang Yu Hui Tailang: Lan Yangyang Dang Dachu,tv,0.07923191846247458,estrito_tv
+2,1,13,pagerank,9,43986,Xi Yangyang Yu Hui Tailang: Jingji Da Lianmeng,tv,0.07845850203765892,estrito_tv
+2,1,13,pagerank,10,43988,Xi Yangyang Yu Hui Tailang: Kaixin Fangshenshi,tv,0.07845850203765892,estrito_tv
+3,16,12,grau,1,1564,Pokemon Advanced Generation,tv,2.0,estrito_tv
+3,16,12,grau,2,1565,Pokemon Diamond & Pearl,tv,2.0,estrito_tv
+3,16,12,grau,3,9107,Pokemon Best Wishes!,tv,2.0,estrito_tv
+3,16,12,grau,4,14093,Pokemon Best Wishes! Season 2,tv,2.0,estrito_tv
+3,16,12,grau,5,17115,Pokemon Best Wishes! Season 2: Episode N,tv,2.0,estrito_tv
+3,16,12,grau,6,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,2.0,estrito_tv
+3,16,12,grau,7,19291,Pokemon XY,tv,2.0,estrito_tv
+3,16,12,grau,8,31592,Pokemon XY&Z,tv,2.0,estrito_tv
+3,16,12,grau,9,34034,Pokemon Sun & Moon,tv,2.0,estrito_tv
+3,16,12,grau,10,40351,Pokemon (2019),tv,2.0,estrito_tv
+3,16,12,intermediacao,1,17115,Pokemon Best Wishes! Season 2: Episode N,tv,0.5454545454545454,estrito_tv
+3,16,12,intermediacao,2,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.5454545454545454,estrito_tv
+3,16,12,intermediacao,3,14093,Pokemon Best Wishes! Season 2,tv,0.509090909090909,estrito_tv
+3,16,12,intermediacao,4,19291,Pokemon XY,tv,0.509090909090909,estrito_tv
+3,16,12,intermediacao,5,9107,Pokemon Best Wishes!,tv,0.43636363636363634,estrito_tv
+3,16,12,intermediacao,6,31592,Pokemon XY&Z,tv,0.43636363636363634,estrito_tv
+3,16,12,intermediacao,7,1565,Pokemon Diamond & Pearl,tv,0.32727272727272727,estrito_tv
+3,16,12,intermediacao,8,34034,Pokemon Sun & Moon,tv,0.32727272727272727,estrito_tv
+3,16,12,intermediacao,9,1564,Pokemon Advanced Generation,tv,0.18181818181818182,estrito_tv
+3,16,12,intermediacao,10,40351,Pokemon (2019),tv,0.18181818181818182,estrito_tv
+3,16,12,proximidade,1,17115,Pokemon Best Wishes! Season 2: Episode N,tv,0.3055555555555556,estrito_tv
+3,16,12,proximidade,2,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.3055555555555556,estrito_tv
+3,16,12,proximidade,3,14093,Pokemon Best Wishes! Season 2,tv,0.2894736842105263,estrito_tv
+3,16,12,proximidade,4,19291,Pokemon XY,tv,0.2894736842105263,estrito_tv
+3,16,12,proximidade,5,9107,Pokemon Best Wishes!,tv,0.2619047619047619,estrito_tv
+3,16,12,proximidade,6,31592,Pokemon XY&Z,tv,0.2619047619047619,estrito_tv
+3,16,12,proximidade,7,1565,Pokemon Diamond & Pearl,tv,0.22916666666666666,estrito_tv
+3,16,12,proximidade,8,34034,Pokemon Sun & Moon,tv,0.22916666666666666,estrito_tv
+3,16,12,proximidade,9,1564,Pokemon Advanced Generation,tv,0.19642857142857142,estrito_tv
+3,16,12,proximidade,10,40351,Pokemon (2019),tv,0.19642857142857142,estrito_tv
+3,16,12,pagerank,1,1564,Pokemon Advanced Generation,tv,0.09663352620969098,estrito_tv
+3,16,12,pagerank,2,40351,Pokemon (2019),tv,0.09663352620969098,estrito_tv
+3,16,12,pagerank,3,1565,Pokemon Diamond & Pearl,tv,0.09082128446521864,estrito_tv
+3,16,12,pagerank,4,34034,Pokemon Sun & Moon,tv,0.09082128446521864,estrito_tv
+3,16,12,pagerank,5,9107,Pokemon Best Wishes!,tv,0.08765414042177612,estrito_tv
+3,16,12,pagerank,6,31592,Pokemon XY&Z,tv,0.08765414042177612,estrito_tv
+3,16,12,pagerank,7,14093,Pokemon Best Wishes! Season 2,tv,0.08601020333227419,estrito_tv
+3,16,12,pagerank,8,19291,Pokemon XY,tv,0.08601020333227419,estrito_tv
+3,16,12,pagerank,9,17115,Pokemon Best Wishes! Season 2: Episode N,tv,0.08531217570492165,estrito_tv
+3,16,12,pagerank,10,17873,Pokemon Best Wishes! Season 2: Decolora Adventure,tv,0.08531217570492165,estrito_tv
+4,4,12,grau,1,23409,Duel Masters VS,tv,2.0,estrito_tv
+4,4,12,grau,2,29687,Duel Masters VSR,tv,2.0,estrito_tv
+4,4,12,grau,3,32582,Duel Masters VSRF,tv,2.0,estrito_tv
+4,4,12,grau,4,34905,Duel Masters (2017),tv,2.0,estrito_tv
+4,4,12,grau,5,37484,Duel Masters!,tv,2.0,estrito_tv
+4,4,12,grau,6,39039,Duel Masters!!,tv,2.0,estrito_tv
+4,4,12,grau,7,41529,Duel Masters King,tv,2.0,estrito_tv
+4,4,12,grau,8,46652,Duel Masters King!,tv,2.0,estrito_tv
+4,4,12,grau,9,51037,Duel Masters King Max,tv,2.0,estrito_tv
+4,4,12,grau,10,52460,Duel Masters Win,tv,2.0,estrito_tv
+4,4,12,intermediacao,1,37484,Duel Masters!,tv,0.5454545454545454,estrito_tv
+4,4,12,intermediacao,2,39039,Duel Masters!!,tv,0.5454545454545454,estrito_tv
+4,4,12,intermediacao,3,34905,Duel Masters (2017),tv,0.509090909090909,estrito_tv
+4,4,12,intermediacao,4,41529,Duel Masters King,tv,0.509090909090909,estrito_tv
+4,4,12,intermediacao,5,32582,Duel Masters VSRF,tv,0.43636363636363634,estrito_tv
+4,4,12,intermediacao,6,46652,Duel Masters King!,tv,0.43636363636363634,estrito_tv
+4,4,12,intermediacao,7,29687,Duel Masters VSR,tv,0.32727272727272727,estrito_tv
+4,4,12,intermediacao,8,51037,Duel Masters King Max,tv,0.32727272727272727,estrito_tv
+4,4,12,intermediacao,9,23409,Duel Masters VS,tv,0.18181818181818182,estrito_tv
+4,4,12,intermediacao,10,52460,Duel Masters Win,tv,0.18181818181818182,estrito_tv
+4,4,12,proximidade,1,37484,Duel Masters!,tv,0.3055555555555556,estrito_tv
+4,4,12,proximidade,2,39039,Duel Masters!!,tv,0.3055555555555556,estrito_tv
+4,4,12,proximidade,3,34905,Duel Masters (2017),tv,0.2894736842105263,estrito_tv
+4,4,12,proximidade,4,41529,Duel Masters King,tv,0.2894736842105263,estrito_tv
+4,4,12,proximidade,5,32582,Duel Masters VSRF,tv,0.2619047619047619,estrito_tv
+4,4,12,proximidade,6,46652,Duel Masters King!,tv,0.2619047619047619,estrito_tv
+4,4,12,proximidade,7,29687,Duel Masters VSR,tv,0.22916666666666666,estrito_tv
+4,4,12,proximidade,8,51037,Duel Masters King Max,tv,0.22916666666666666,estrito_tv
+4,4,12,proximidade,9,23409,Duel Masters VS,tv,0.19642857142857142,estrito_tv
+4,4,12,proximidade,10,52460,Duel Masters Win,tv,0.19642857142857142,estrito_tv
+4,4,12,pagerank,1,23409,Duel Masters VS,tv,0.09663352620969098,estrito_tv
+4,4,12,pagerank,2,52460,Duel Masters Win,tv,0.09663352620969098,estrito_tv
+4,4,12,pagerank,3,29687,Duel Masters VSR,tv,0.09082128446521864,estrito_tv
+4,4,12,pagerank,4,51037,Duel Masters King Max,tv,0.09082128446521864,estrito_tv
+4,4,12,pagerank,5,32582,Duel Masters VSRF,tv,0.08765414042177612,estrito_tv
+4,4,12,pagerank,6,46652,Duel Masters King!,tv,0.08765414042177612,estrito_tv
+4,4,12,pagerank,7,34905,Duel Masters (2017),tv,0.08601020333227419,estrito_tv
+4,4,12,pagerank,8,41529,Duel Masters King,tv,0.08601020333227419,estrito_tv
+4,4,12,pagerank,9,37484,Duel Masters!,tv,0.08531217570492165,estrito_tv
+4,4,12,pagerank,10,39039,Duel Masters!!,tv,0.08531217570492165,estrito_tv
+5,7,11,grau,1,38123,Zhu Zhu Xia: Xingfu Jiuyuan Dui,tv,2.0,estrito_tv
+5,7,11,grau,2,38124,Zhu Zhu Xia: Bian Shen Xiao Ying Xiong,tv,2.0,estrito_tv
+5,7,11,grau,3,38125,Zhu Zhu Xia: Bian Shen Zhandu,tv,2.0,estrito_tv
+5,7,11,grau,4,38126,Zhu Zhu Xia: Bai Bian Lian Meng,tv,2.0,estrito_tv
+5,7,11,grau,5,38127,Zhu Zhu Xia: Wu Ling Shou Wei Zhe,tv,2.0,estrito_tv
+5,7,11,grau,6,38128,Zhu Zhu Xia: Guang Ming Shou Wei Zhe,tv,2.0,estrito_tv
+5,7,11,grau,7,38129,Zhu Zhu Xia: Meng Xiang Shou Wei Zhe,tv,2.0,estrito_tv
+5,7,11,grau,8,38131,Zhu Zhu Xia: Chao Xing Meng Chong,tv,2.0,estrito_tv
+5,7,11,grau,9,38138,Zhu Zhu Xia: Jing Qiu Xiao Yingxiong,tv,2.0,estrito_tv
+5,7,11,grau,10,38122,Zhu Zhu Xia: Jimu Shijie de Tonghua,tv,1.0,estrito_tv
+5,7,11,intermediacao,1,38127,Zhu Zhu Xia: Wu Ling Shou Wei Zhe,tv,0.5555555555555556,estrito_tv
+5,7,11,intermediacao,2,38126,Zhu Zhu Xia: Bai Bian Lian Meng,tv,0.5333333333333333,estrito_tv
+5,7,11,intermediacao,3,38128,Zhu Zhu Xia: Guang Ming Shou Wei Zhe,tv,0.5333333333333333,estrito_tv
+5,7,11,intermediacao,4,38125,Zhu Zhu Xia: Bian Shen Zhandu,tv,0.4666666666666667,estrito_tv
+5,7,11,intermediacao,5,38129,Zhu Zhu Xia: Meng Xiang Shou Wei Zhe,tv,0.4666666666666667,estrito_tv
+5,7,11,intermediacao,6,38124,Zhu Zhu Xia: Bian Shen Xiao Ying Xiong,tv,0.35555555555555557,estrito_tv
+5,7,11,intermediacao,7,38131,Zhu Zhu Xia: Chao Xing Meng Chong,tv,0.35555555555555557,estrito_tv
+5,7,11,intermediacao,8,38123,Zhu Zhu Xia: Xingfu Jiuyuan Dui,tv,0.2,estrito_tv
+5,7,11,intermediacao,9,38138,Zhu Zhu Xia: Jing Qiu Xiao Yingxiong,tv,0.2,estrito_tv
+5,7,11,intermediacao,10,38122,Zhu Zhu Xia: Jimu Shijie de Tonghua,tv,0.0,estrito_tv
+5,7,11,proximidade,1,38127,Zhu Zhu Xia: Wu Ling Shou Wei Zhe,tv,0.3333333333333333,estrito_tv
+5,7,11,proximidade,2,38126,Zhu Zhu Xia: Bai Bian Lian Meng,tv,0.3225806451612903,estrito_tv
+5,7,11,proximidade,3,38128,Zhu Zhu Xia: Guang Ming Shou Wei Zhe,tv,0.3225806451612903,estrito_tv
+5,7,11,proximidade,4,38125,Zhu Zhu Xia: Bian Shen Zhandu,tv,0.29411764705882354,estrito_tv
+5,7,11,proximidade,5,38129,Zhu Zhu Xia: Meng Xiang Shou Wei Zhe,tv,0.29411764705882354,estrito_tv
+5,7,11,proximidade,6,38124,Zhu Zhu Xia: Bian Shen Xiao Ying Xiong,tv,0.2564102564102564,estrito_tv
+5,7,11,proximidade,7,38131,Zhu Zhu Xia: Chao Xing Meng Chong,tv,0.2564102564102564,estrito_tv
+5,7,11,proximidade,8,38123,Zhu Zhu Xia: Xingfu Jiuyuan Dui,tv,0.21739130434782608,estrito_tv
+5,7,11,proximidade,9,38138,Zhu Zhu Xia: Jing Qiu Xiao Yingxiong,tv,0.21739130434782608,estrito_tv
+5,7,11,proximidade,10,38122,Zhu Zhu Xia: Jimu Shijie de Tonghua,tv,0.18181818181818182,estrito_tv
+5,7,11,pagerank,1,38123,Zhu Zhu Xia: Xingfu Jiuyuan Dui,tv,0.10549480957565062,estrito_tv
+5,7,11,pagerank,2,38138,Zhu Zhu Xia: Jing Qiu Xiao Yingxiong,tv,0.10549480957565062,estrito_tv
+5,7,11,pagerank,3,38124,Zhu Zhu Xia: Bian Shen Xiao Ying Xiong,tv,0.09919542195286615,estrito_tv
+5,7,11,pagerank,4,38131,Zhu Zhu Xia: Chao Xing Meng Chong,tv,0.09919542195286615,estrito_tv
+5,7,11,pagerank,5,38125,Zhu Zhu Xia: Bian Shen Zhandu,tv,0.09581850435365868,estrito_tv
+5,7,11,pagerank,6,38129,Zhu Zhu Xia: Meng Xiang Shou Wei Zhe,tv,0.09581850435365868,estrito_tv
+5,7,11,pagerank,7,38126,Zhu Zhu Xia: Bai Bian Lian Meng,tv,0.0941764383078878,estrito_tv
+5,7,11,pagerank,8,38128,Zhu Zhu Xia: Guang Ming Shou Wei Zhe,tv,0.0941764383078878,estrito_tv
+5,7,11,pagerank,9,38127,Zhu Zhu Xia: Wu Ling Shou Wei Zhe,tv,0.09368543630756357,estrito_tv
+5,7,11,pagerank,10,38122,Zhu Zhu Xia: Jimu Shijie de Tonghua,tv,0.05847210765615507,estrito_tv
