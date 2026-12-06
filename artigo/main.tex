@@ -8,7 +8,7 @@
 \usepackage{amsmath}
 \usepackage[brazil]{babel}
 \usepackage[utf8]{inputenc}
-\graphicspath{{../figuras/}}
+\graphicspath{{figuras/}}
 
 \sloppy
 
@@ -20,7 +20,7 @@
 \author{Rafael Chang\inst{1}, Ayko Berger Colaço\inst{1}, Tiago Nunes Matos\inst{1}}
 
 \address{Universidade Federal de Viçosa (UFV) -- Viçosa -- MG -- Brasil\\
-  \email{\todo{e-mail de Rafael}, ayko.colaco@ufv.br, \todo{e-mail de Tiago}}}
+  \email{rafael.chang@ufv.br, ayko.colaco@ufv.br, tiago.nunes@ufv.br}}
 
 \begin{document}
 
@@ -56,7 +56,7 @@ As contribuições são: (i) uma coleta própria, pela API oficial do MAL, de 30
 
 Usamos a \textbf{API oficial do MyAnimeList, versão 2}~\cite{malapi}, autenticada por um \emph{Client ID} enviado no cabeçalho \texttt{X-MAL-CLIENT-ID} (dados públicos, sem login de usuário). Fizemos uma chamada por anime, \texttt{GET /anime/\{id\}}, com os campos título, datas, nota média (\texttt{mean}), número de avaliadores (\texttt{num\_scoring\_users}), número de usuários que o têm na lista (\texttt{num\_list\_users}), tipo de mídia, status, episódios, duração, estação de estreia, fonte, classificação etária, estúdios, gêneros e \texttt{related\_anime}. Este último traz as relações com o \emph{tipo} da relação, o que a base preliminar que usamos como semente não tinha.
 
-A primeira escolha era a Jikan, API não oficial que raspa o site do MAL. Ela deixou de responder durante o projeto (tempos de conexão esgotados), e o contrato da API oficial proíbe obter dados do MAL por \emph{scraping}; migramos, portanto, para a API oficial. O coletor próprio (\texttt{coletar\_anime.py}) respeita o limite de uma requisição por segundo, repete falhas com espera exponencial (de 2 a 120 s, até 6 tentativas) e grava cada anime em disco ao coletá-lo, o que permite retomar a coleta. O código está em \texttt{<URL-DO-REPOSITORIO>} \todo{trocar pelo link definitivo; o repositório atual é privado, em github.com/AykOwO/mal-franquias}.
+A primeira escolha era a Jikan, API não oficial que raspa o site do MAL. Ela deixou de responder durante o projeto (tempos de conexão esgotados), e o contrato da API oficial proíbe obter dados do MAL por \emph{scraping}; migramos, portanto, para a API oficial. O coletor próprio (\texttt{coletar\_anime.py}) respeita o limite de uma requisição por segundo, repete falhas com espera exponencial (de 2 a 120 s, até 6 tentativas) e grava cada anime em disco ao coletá-lo, o que permite retomar a coleta. O código está em \texttt{<https://github.com/nunesfnj/mineracao-dados>}.
 
 \subsection{Descoberta dos ids}
 
